@@ -1,155 +1,162 @@
 {
   "season": 2026,
-  "round": 22,
-  "event_name": "Qatar Grand Prix",
+  "round": 23,
+  "event_name": "Abu Dhabi Grand Prix",
   "method": "teammate qualifying gaps (last session both ran), every past race fitted at once, recent races weighted more; negative = faster than an average driver, in % of a lap",
   "drivers": [
     {
       "rank": 1,
       "driver": "VER",
       "team": "Red Bull Racing",
-      "rating_pct": -0.4366,
-      "vs_teammate_pct": -0.2287
+      "rating_pct": -0.4231,
+      "vs_teammate_pct": -0.212
     },
     {
       "rank": 2,
       "driver": "BEA",
       "team": "Haas F1 Team",
-      "rating_pct": -0.2609,
-      "vs_teammate_pct": -0.2609
+      "rating_pct": -0.2808,
+      "vs_teammate_pct": -0.2267
     },
     {
       "rank": 3,
-      "driver": "SAI",
-      "team": "Williams",
-      "rating_pct": -0.2187,
-      "vs_teammate_pct": -0.2437
+      "driver": "ALO",
+      "team": "Aston Martin",
+      "rating_pct": -0.246,
+      "vs_teammate_pct": -0.4601
     },
     {
       "rank": 4,
-      "driver": "HAD",
-      "team": "Red Bull Racing",
-      "rating_pct": -0.2079,
-      "vs_teammate_pct": 0.2287
+      "driver": "SAI",
+      "team": "Williams",
+      "rating_pct": -0.2189,
+      "vs_teammate_pct": -0.2417
     },
     {
       "rank": 5,
-      "driver": "GAS",
-      "team": "Alpine",
-      "rating_pct": -0.2002,
-      "vs_teammate_pct": -0.3602
+      "driver": "HAD",
+      "team": "Red Bull Racing",
+      "rating_pct": -0.2111,
+      "vs_teammate_pct": 0.212
     },
     {
       "rank": 6,
-      "driver": "LEC",
-      "team": "Ferrari",
-      "rating_pct": -0.1667,
-      "vs_teammate_pct": -0.1078
+      "driver": "GAS",
+      "team": "Alpine",
+      "rating_pct": -0.2018,
+      "vs_teammate_pct": -0.3508
     },
     {
       "rank": 7,
-      "driver": "NOR",
-      "team": "McLaren",
-      "rating_pct": -0.1301,
-      "vs_teammate_pct": -0.1914
+      "driver": "LEC",
+      "team": "Ferrari",
+      "rating_pct": -0.1675,
+      "vs_teammate_pct": -0.1103
     },
     {
       "rank": 8,
-      "driver": "RUS",
-      "team": "Mercedes",
-      "rating_pct": -0.1248,
-      "vs_teammate_pct": -0.1441
+      "driver": "NOR",
+      "team": "McLaren",
+      "rating_pct": -0.1278,
+      "vs_teammate_pct": -0.1879
     },
     {
       "rank": 9,
-      "driver": "HUL",
-      "team": "Audi",
-      "rating_pct": -0.0977,
-      "vs_teammate_pct": -0.0665
+      "driver": "RUS",
+      "team": "Mercedes",
+      "rating_pct": -0.1236,
+      "vs_teammate_pct": -0.1444
     },
     {
       "rank": 10,
-      "driver": "HAM",
-      "team": "Ferrari",
-      "rating_pct": -0.0589,
-      "vs_teammate_pct": 0.1078
+      "driver": "HUL",
+      "team": "Audi",
+      "rating_pct": -0.093,
+      "vs_teammate_pct": -0.052
     },
     {
       "rank": 11,
-      "driver": "LAW",
-      "team": "Racing Bulls",
-      "rating_pct": -0.0326,
-      "vs_teammate_pct": -0.0134
+      "driver": "HAM",
+      "team": "Ferrari",
+      "rating_pct": -0.0572,
+      "vs_teammate_pct": 0.1103
     },
     {
       "rank": 12,
-      "driver": "BOR",
-      "team": "Audi",
-      "rating_pct": -0.0312,
-      "vs_teammate_pct": 0.0665
+      "driver": "OCO",
+      "team": "Haas F1 Team",
+      "rating_pct": -0.0541,
+      "vs_teammate_pct": 0.2267
     },
     {
       "rank": 13,
-      "driver": "LIN",
-      "team": "Racing Bulls",
-      "rating_pct": -0.0191,
-      "vs_teammate_pct": 0.0134
+      "driver": "BOR",
+      "team": "Audi",
+      "rating_pct": -0.0409,
+      "vs_teammate_pct": 0.052
     },
     {
       "rank": 14,
-      "driver": "CAM",
-      "team": "Haas F1 Team",
-      "rating_pct": 0.0,
-      "vs_teammate_pct": 0.2609
+      "driver": "LAW",
+      "team": "Racing Bulls",
+      "rating_pct": -0.0287,
+      "vs_teammate_pct": -0.0048
     },
     {
       "rank": 15,
-      "driver": "PER",
-      "team": "Cadillac",
-      "rating_pct": 0.0035,
-      "vs_teammate_pct": -0.0482
+      "driver": "LIN",
+      "team": "Racing Bulls",
+      "rating_pct": -0.0239,
+      "vs_teammate_pct": 0.0048
     },
     {
       "rank": 16,
-      "driver": "ANT",
-      "team": "Mercedes",
-      "rating_pct": 0.0193,
-      "vs_teammate_pct": 0.1441
+      "driver": "PER",
+      "team": "Cadillac",
+      "rating_pct": 0.0196,
+      "vs_teammate_pct": -0.0158
     },
     {
       "rank": 17,
-      "driver": "ALB",
-      "team": "Williams",
-      "rating_pct": 0.025,
-      "vs_teammate_pct": 0.2437
+      "driver": "ANT",
+      "team": "Mercedes",
+      "rating_pct": 0.0208,
+      "vs_teammate_pct": 0.1444
     },
     {
       "rank": 18,
-      "driver": "BOT",
-      "team": "Cadillac",
-      "rating_pct": 0.0517,
-      "vs_teammate_pct": 0.0482
+      "driver": "ALB",
+      "team": "Williams",
+      "rating_pct": 0.0227,
+      "vs_teammate_pct": 0.2417
     },
     {
       "rank": 19,
-      "driver": "PIA",
-      "team": "McLaren",
-      "rating_pct": 0.0613,
-      "vs_teammate_pct": 0.1914
+      "driver": "BOT",
+      "team": "Cadillac",
+      "rating_pct": 0.0355,
+      "vs_teammate_pct": 0.0158
     },
     {
       "rank": 20,
-      "driver": "COL",
-      "team": "Alpine",
-      "rating_pct": 0.16,
-      "vs_teammate_pct": 0.3602
+      "driver": "PIA",
+      "team": "McLaren",
+      "rating_pct": 0.06,
+      "vs_teammate_pct": 0.1879
     },
     {
       "rank": 21,
+      "driver": "COL",
+      "team": "Alpine",
+      "rating_pct": 0.1491,
+      "vs_teammate_pct": 0.3508
+    },
+    {
+      "rank": 22,
       "driver": "STR",
       "team": "Aston Martin",
-      "rating_pct": 0.2125,
-      "vs_teammate_pct": null
+      "rating_pct": 0.214,
+      "vs_teammate_pct": 0.4601
     }
   ]
 }
