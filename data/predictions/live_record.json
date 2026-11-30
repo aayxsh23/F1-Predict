@@ -1,7 +1,90 @@
 {
   "method": "every forecast snapshot the app published (data/predictions/timeline), scored against the race result",
-  "generated_at": "2026-11-09T09:33:59+00:00",
+  "generated_at": "2026-11-30T09:34:54+00:00",
   "races": [
+    {
+      "season": 2026,
+      "round": 22,
+      "location": "Lusail",
+      "snapshots": [
+        {
+          "label": "Before practice",
+          "stage": "pre_weekend",
+          "generated_at": "2026-11-27T12:31:40.179809+00:00",
+          "cars": 21,
+          "finish_mae": 2.56,
+          "finish_mae_finishers": 1.955,
+          "order_agreement": 0.925,
+          "winner_called": true,
+          "podium_called": 1,
+          "quali_mae": 0.523,
+          "pole_called": true
+        },
+        {
+          "label": "After FP1",
+          "stage": "post_practice",
+          "generated_at": "2026-11-27T15:01:47.543738+00:00",
+          "cars": 21,
+          "finish_mae": 2.462,
+          "finish_mae_finishers": 1.855,
+          "order_agreement": 0.925,
+          "winner_called": true,
+          "podium_called": 1,
+          "quali_mae": 0.38,
+          "pole_called": false
+        },
+        {
+          "label": "After FP2",
+          "stage": "post_practice",
+          "generated_at": "2026-11-27T18:31:50.857779+00:00",
+          "cars": 21,
+          "finish_mae": 2.47,
+          "finish_mae_finishers": 1.863,
+          "order_agreement": 0.93,
+          "winner_called": true,
+          "podium_called": 1,
+          "quali_mae": 0.386,
+          "pole_called": true
+        },
+        {
+          "label": "After FP3",
+          "stage": "post_practice",
+          "generated_at": "2026-11-28T16:01:57.844375+00:00",
+          "cars": 21,
+          "finish_mae": 2.467,
+          "finish_mae_finishers": 1.86,
+          "order_agreement": 0.925,
+          "winner_called": true,
+          "podium_called": 1,
+          "quali_mae": 0.362,
+          "pole_called": false
+        },
+        {
+          "label": "After qualifying",
+          "stage": "post_quali",
+          "generated_at": "2026-11-28T19:33:14.645226+00:00",
+          "cars": 21,
+          "finish_mae": 1.905,
+          "finish_mae_finishers": 1.207,
+          "order_agreement": 0.965,
+          "winner_called": true,
+          "podium_called": 2,
+          "grid_baseline_mae": 2.333
+        },
+        {
+          "label": "Official grid",
+          "stage": "race_day",
+          "generated_at": "2026-11-28T21:01:59.318214+00:00",
+          "cars": 21,
+          "finish_mae": 1.824,
+          "finish_mae_finishers": 1.116,
+          "order_agreement": 0.968,
+          "winner_called": true,
+          "podium_called": 2,
+          "grid_baseline_mae": 2.238
+        }
+      ]
+    },
     {
       "season": 2026,
       "round": 20,
@@ -180,19 +263,35 @@
   "by_stage": [
     {
       "label": "Before practice",
-      "races": 5,
-      "finish_mae": 2.982,
-      "finish_mae_finishers": 2.264,
-      "winner_called_share": 0.2,
-      "quali_mae": 0.701
+      "races": 6,
+      "finish_mae": 2.911,
+      "finish_mae_finishers": 2.212,
+      "winner_called_share": 0.333,
+      "quali_mae": 0.671
+    },
+    {
+      "label": "After FP1",
+      "races": 1,
+      "finish_mae": 2.462,
+      "finish_mae_finishers": 1.855,
+      "winner_called_share": 1.0,
+      "quali_mae": 0.38
     },
     {
       "label": "After FP2",
+      "races": 2,
+      "finish_mae": 2.607,
+      "finish_mae_finishers": 2.147,
+      "winner_called_share": 0.5,
+      "quali_mae": 1.026
+    },
+    {
+      "label": "After FP3",
       "races": 1,
-      "finish_mae": 2.744,
-      "finish_mae_finishers": 2.43,
-      "winner_called_share": 0.0,
-      "quali_mae": 1.665
+      "finish_mae": 2.467,
+      "finish_mae_finishers": 1.86,
+      "winner_called_share": 1.0,
+      "quali_mae": 0.362
     },
     {
       "label": "After the Sprint",
@@ -204,19 +303,19 @@
     },
     {
       "label": "After qualifying",
-      "races": 1,
-      "finish_mae": 2.232,
-      "finish_mae_finishers": 1.473,
+      "races": 2,
+      "finish_mae": 2.069,
+      "finish_mae_finishers": 1.34,
       "winner_called_share": 1.0,
-      "grid_baseline_mae": 2.455
+      "grid_baseline_mae": 2.394
     },
     {
       "label": "Official grid",
-      "races": 3,
-      "finish_mae": 2.417,
-      "finish_mae_finishers": 1.822,
-      "winner_called_share": 0.667,
-      "grid_baseline_mae": 3.397
+      "races": 4,
+      "finish_mae": 2.268,
+      "finish_mae_finishers": 1.646,
+      "winner_called_share": 0.75,
+      "grid_baseline_mae": 3.107
     }
   ]
 }
