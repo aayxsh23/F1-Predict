@@ -2,19 +2,19 @@
   "global": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -22,24 +22,24 @@
       "MEDIUM": 31,
       "HARD": 42
     },
-    "pit_loss_s": 22.9165,
-    "sc_probability": 0.75
+    "pit_loss_s": 22.974000000000004,
+    "sc_probability": 0.7512953367875648
   },
   "Austin": {
     "compounds": {
       "SOFT": {
-        "offset_s": 0.037877188710910836,
-        "deg_s_per_lap": 0.053959526710069934,
+        "offset_s": 0.038053814418168325,
+        "deg_s_per_lap": 0.0539739736772966,
         "laps": 774
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.05167638843278938,
+        "deg_s_per_lap": 0.051698442111040695,
         "laps": 1801
       },
       "HARD": {
-        "offset_s": 0.26982062085234937,
-        "deg_s_per_lap": 0.043836748195491625,
+        "offset_s": 0.2693682418211642,
+        "deg_s_per_lap": 0.043859965831162785,
         "laps": 1847
       }
     },
@@ -49,25 +49,25 @@
       "HARD": 36
     },
     "pit_loss_s": 21.644999999999982,
-    "sc_probability": 0.75,
+    "sc_probability": 0.7502590673575129,
     "races": 5,
     "green_laps": 4422
   },
   "Baku": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.08850047555735621,
-        "deg_s_per_lap": 0.025451962444530702,
+        "offset_s": -0.0882236283206135,
+        "deg_s_per_lap": 0.025474606956578907,
         "laps": 349
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.022704935045221954,
+        "deg_s_per_lap": 0.02273605052331884,
         "laps": 1160
       },
       "HARD": {
-        "offset_s": 0.13429631666797093,
-        "deg_s_per_lap": 0.020213457846231842,
+        "offset_s": 0.13393014387147487,
+        "deg_s_per_lap": 0.02023225108375097,
         "laps": 2376
       }
     },
@@ -77,25 +77,25 @@
       "HARD": 43
     },
     "pit_loss_s": 22.563000000000017,
-    "sc_probability": 0.95,
+    "sc_probability": 0.950259067357513,
     "races": 5,
     "green_laps": 3885
   },
   "Barcelona": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.199280717079077,
-        "deg_s_per_lap": 0.08865708232685744,
+        "offset_s": -0.1991932240072119,
+        "deg_s_per_lap": 0.08866423875703638,
         "laps": 1970
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.0775124022865245,
+        "deg_s_per_lap": 0.07753307526175071,
         "laps": 1948
       },
       "HARD": {
-        "offset_s": 0.012329568283226046,
-        "deg_s_per_lap": 0.07163118984379147,
+        "offset_s": 0.01180855563172778,
+        "deg_s_per_lap": 0.0716579299910765,
         "laps": 1551
       }
     },
@@ -105,25 +105,25 @@
       "HARD": 30
     },
     "pit_loss_s": 23.585000000000008,
-    "sc_probability": 0.5909090909090909,
+    "sc_probability": 0.5911446066886481,
     "races": 5,
     "green_laps": 5469
   },
   "Budapest": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.12997993009089925,
-        "deg_s_per_lap": 0.0628336392925044,
+        "offset_s": -0.12978863988765177,
+        "deg_s_per_lap": 0.06284928573117977,
         "laps": 684
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.05612981906946859,
+        "deg_s_per_lap": 0.05614791081223085,
         "laps": 2283
       },
       "HARD": {
-        "offset_s": 0.04166247956908385,
-        "deg_s_per_lap": 0.05789466030218841,
+        "offset_s": 0.041368354660787234,
+        "deg_s_per_lap": 0.05790975579621419,
         "laps": 3056
       }
     },
@@ -133,25 +133,25 @@
       "HARD": 39
     },
     "pit_loss_s": 21.879000000000005,
-    "sc_probability": 0.5,
+    "sc_probability": 0.5002355157795573,
     "races": 5,
     "green_laps": 6023
   },
   "Imola": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.32533868238862274,
-        "deg_s_per_lap": 0.04852764558265035,
+        "offset_s": -0.32488093717820266,
+        "deg_s_per_lap": 0.04856508650875213,
         "laps": 53
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.012811491966020244,
+        "deg_s_per_lap": 0.01283801663587333,
         "laps": 1430
       },
       "HARD": {
-        "offset_s": -0.4287959075172234,
-        "deg_s_per_lap": 0.04769507104287449,
+        "offset_s": -0.4293794297233503,
+        "deg_s_per_lap": 0.047725019393823453,
         "laps": 1342
       }
     },
@@ -161,25 +161,25 @@
       "HARD": 39
     },
     "pit_loss_s": 28.25200000000001,
-    "sc_probability": 0.7857142857142857,
+    "sc_probability": 0.7860843819393042,
     "races": 3,
     "green_laps": 2825
   },
   "Jeddah": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.2576487151212108,
-        "deg_s_per_lap": 0.044084949308571944,
+        "offset_s": -0.25721671807887686,
+        "deg_s_per_lap": 0.04412028418258049,
         "laps": 80
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.02185749256462054,
+        "deg_s_per_lap": 0.021893395039347716,
         "laps": 952
       },
       "HARD": {
-        "offset_s": 0.1274795062946882,
-        "deg_s_per_lap": 0.009878681656153805,
+        "offset_s": 0.12705614282818548,
+        "deg_s_per_lap": 0.009900410114026818,
         "laps": 2001
       }
     },
@@ -189,25 +189,25 @@
       "HARD": 43
     },
     "pit_loss_s": 21.666999999999987,
-    "sc_probability": 0.9285714285714286,
+    "sc_probability": 0.9289415247964471,
     "races": 4,
     "green_laps": 3033
   },
   "Kuala Lumpur": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.04424522312465988,
-        "deg_s_per_lap": 0.04594202778948732,
+        "offset_s": -0.0439002005284531,
+        "deg_s_per_lap": 0.04597024865392011,
         "laps": 201
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.04148912642307237,
+        "deg_s_per_lap": 0.04158962361941014,
         "laps": 83
       },
       "HARD": {
-        "offset_s": -0.06423401454134571,
-        "deg_s_per_lap": 0.05909637180332508,
+        "offset_s": -0.06591695441398332,
+        "deg_s_per_lap": 0.05918274602079711,
         "laps": 204
       }
     },
@@ -217,25 +217,25 @@
       "HARD": 42
     },
     "pit_loss_s": 26.730999999999995,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8341968911917098,
     "races": 1,
     "green_laps": 488
   },
   "Las Vegas": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.20917079872127395,
-        "deg_s_per_lap": 0.045787440692938323,
+        "offset_s": -0.20866380952733682,
+        "deg_s_per_lap": 0.04582890949373076,
         "laps": 9
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.047227384626038704,
+        "deg_s_per_lap": 0.047278318672031514,
         "laps": 553
       },
       "HARD": {
-        "offset_s": 0.15727438453454815,
-        "deg_s_per_lap": 0.03493227598090104,
+        "offset_s": 0.15678591952586332,
+        "deg_s_per_lap": 0.03495734567208465,
         "laps": 1681
       }
     },
@@ -245,25 +245,25 @@
       "HARD": 33
     },
     "pit_loss_s": 23.589999999999975,
-    "sc_probability": 0.7,
+    "sc_probability": 0.7005181347150259,
     "races": 3,
     "green_laps": 2243
   },
   "Le Castellet": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 0
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.05108900189231219,
+        "deg_s_per_lap": 0.05115795096309506,
         "laps": 304
       },
       "HARD": {
-        "offset_s": 0.2800385326750433,
-        "deg_s_per_lap": 0.046855845205497876,
+        "offset_s": 0.278891246351033,
+        "deg_s_per_lap": 0.046914727854880614,
         "laps": 486
       }
     },
@@ -273,53 +273,53 @@
       "HARD": 42
     },
     "pit_loss_s": 29.164,
-    "sc_probability": 0.75,
+    "sc_probability": 0.7504317789291882,
     "races": 1,
     "green_laps": 790
   },
   "Lusail": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.1216862599826664,
-        "deg_s_per_lap": 0.05162903335364022,
+        "offset_s": -0.11540752270100016,
+        "deg_s_per_lap": 0.04965638352637765,
         "laps": 90
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.011361735474640203,
-        "laps": 1478
+        "deg_s_per_lap": 0.01536034746554073,
+        "laps": 1834
       },
       "HARD": {
-        "offset_s": -0.37166836838655615,
-        "deg_s_per_lap": 0.0361951026023098,
-        "laps": 838
+        "offset_s": -0.46553079638906514,
+        "deg_s_per_lap": 0.043106626758998366,
+        "laps": 1491
       }
     },
     "max_stint": {
       "SOFT": 17,
-      "MEDIUM": 34,
+      "MEDIUM": 26,
       "HARD": 25
     },
-    "pit_loss_s": 28.420500000000004,
-    "sc_probability": 0.9166666666666666,
-    "races": 3,
-    "green_laps": 2406
+    "pit_loss_s": 27.963499999999996,
+    "sc_probability": 0.9289415247964471,
+    "races": 4,
+    "green_laps": 3415
   },
   "Madrid": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.09585752651458056,
-        "deg_s_per_lap": 0.038569510120959084,
+        "offset_s": -0.09541727475169247,
+        "deg_s_per_lap": 0.03860552018364296,
         "laps": 71
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.03905383031647046,
+        "deg_s_per_lap": 0.039142894804234024,
         "laps": 145
       },
       "HARD": {
-        "offset_s": 0.02636890585092695,
-        "deg_s_per_lap": 0.015222222624220327,
+        "offset_s": 0.02549562777268544,
+        "deg_s_per_lap": 0.015267042235348421,
         "laps": 764
       }
     },
@@ -329,25 +329,25 @@
       "HARD": 42
     },
     "pit_loss_s": 25.86099999999999,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8341968911917098,
     "races": 1,
     "green_laps": 980
   },
   "Marina Bay": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.4297919641838226,
-        "deg_s_per_lap": 0.047666114350978415,
+        "offset_s": -0.4296429996864661,
+        "deg_s_per_lap": 0.04767829879029171,
         "laps": 992
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.03257111118900129,
+        "deg_s_per_lap": 0.03259236344199216,
         "laps": 1884
       },
       "HARD": {
-        "offset_s": 0.07173297017365474,
-        "deg_s_per_lap": 0.044737480981400436,
+        "offset_s": 0.07118734715536536,
+        "deg_s_per_lap": 0.04476548421669464,
         "laps": 1463
       }
     },
@@ -357,25 +357,25 @@
       "HARD": 42
     },
     "pit_loss_s": 25.655,
-    "sc_probability": 0.7222222222222222,
+    "sc_probability": 0.7225100748416811,
     "races": 5,
     "green_laps": 4339
   },
   "Melbourne": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.24166559114030708,
-        "deg_s_per_lap": 0.05066405056014515,
+        "offset_s": -0.24127508533932726,
+        "deg_s_per_lap": 0.05069599168919243,
         "laps": 131
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.03697820929157011,
+        "deg_s_per_lap": 0.037023070794186694,
         "laps": 682
       },
       "HARD": {
-        "offset_s": 0.21954698970689945,
-        "deg_s_per_lap": 0.010450324214594731,
+        "offset_s": 0.21918805761541882,
+        "deg_s_per_lap": 0.010468745834422805,
         "laps": 2432
       }
     },
@@ -385,25 +385,25 @@
       "HARD": 46
     },
     "pit_loss_s": 21.59349999999999,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8336211859527922,
     "races": 5,
     "green_laps": 3245
   },
   "Mexico City": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.2432543505522789,
-        "deg_s_per_lap": 0.04233726769088647,
+        "offset_s": -0.24316098784164392,
+        "deg_s_per_lap": 0.0423449042237654,
         "laps": 1821
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.03765651239321281,
+        "deg_s_per_lap": 0.037674214853399224,
         "laps": 2342
       },
       "HARD": {
-        "offset_s": 0.18268549612831128,
-        "deg_s_per_lap": 0.030481091357462912,
+        "offset_s": 0.18212014813995026,
+        "deg_s_per_lap": 0.030510106945534715,
         "laps": 1398
       }
     },
@@ -413,25 +413,25 @@
       "HARD": 43
     },
     "pit_loss_s": 23.345,
-    "sc_probability": 0.95,
+    "sc_probability": 0.950259067357513,
     "races": 5,
     "green_laps": 5561
   },
   "Miami": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.18154220448103897,
-        "deg_s_per_lap": 0.03742463599232265,
+        "offset_s": -0.18113956646099957,
+        "deg_s_per_lap": 0.03745756946712674,
         "laps": 115
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.02225907035729907,
+        "deg_s_per_lap": 0.02228312394789924,
         "laps": 1618
       },
       "HARD": {
-        "offset_s": -0.0035246184064774543,
-        "deg_s_per_lap": 0.022155491009627503,
+        "offset_s": -0.0038843125618465675,
+        "deg_s_per_lap": 0.02217395174117496,
         "laps": 2426
       }
     },
@@ -441,25 +441,25 @@
       "HARD": 42
     },
     "pit_loss_s": 20.602000000000004,
-    "sc_probability": 0.7857142857142857,
+    "sc_probability": 0.7860843819393042,
     "races": 5,
     "green_laps": 4159
   },
   "Monaco": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.24573739481431955,
-        "deg_s_per_lap": 0.04736555540665936,
+        "offset_s": -0.2454598063533821,
+        "deg_s_per_lap": 0.04738826054658454,
         "laps": 347
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.018043877751479767,
+        "deg_s_per_lap": 0.01806447178874372,
         "laps": 1957
       },
       "HARD": {
-        "offset_s": 0.11630104679024995,
-        "deg_s_per_lap": 0.013687281130104163,
+        "offset_s": 0.1159593675690489,
+        "deg_s_per_lap": 0.013704817273752265,
         "laps": 2575
       }
     },
@@ -469,25 +469,25 @@
       "HARD": 57
     },
     "pit_loss_s": 19.70199999999997,
-    "sc_probability": 0.75,
+    "sc_probability": 0.7502590673575129,
     "races": 5,
     "green_laps": 4879
   },
   "Montréal": {
     "compounds": {
       "SOFT": {
-        "offset_s": 0.04901789117682702,
-        "deg_s_per_lap": 0.02439053148221962,
+        "offset_s": 0.04928037039242231,
+        "deg_s_per_lap": 0.024412000772756463,
         "laps": 390
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.011402646956792231,
+        "deg_s_per_lap": 0.011428659896680304,
         "laps": 1466
       },
       "HARD": {
-        "offset_s": -0.24983091940894342,
-        "deg_s_per_lap": 0.023808891445434188,
+        "offset_s": -0.25017951189285054,
+        "deg_s_per_lap": 0.0238267824013166,
         "laps": 2516
       }
     },
@@ -497,25 +497,25 @@
       "HARD": 47
     },
     "pit_loss_s": 20.216000000000008,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8336211859527922,
     "races": 5,
     "green_laps": 4372
   },
   "Monza": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.2615156591108684,
-        "deg_s_per_lap": 0.043751311427529395,
+        "offset_s": -0.26119216678587576,
+        "deg_s_per_lap": 0.04377777123957948,
         "laps": 241
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.02776200226784914,
+        "deg_s_per_lap": 0.027784516250145587,
         "laps": 1756
       },
       "HARD": {
-        "offset_s": -0.03150239816296184,
-        "deg_s_per_lap": 0.030106782938041206,
+        "offset_s": -0.03187297624647373,
+        "deg_s_per_lap": 0.030125802269923486,
         "laps": 2343
       }
     },
@@ -525,25 +525,25 @@
       "HARD": 47
     },
     "pit_loss_s": 25.72199999999998,
-    "sc_probability": 0.65,
+    "sc_probability": 0.6502590673575129,
     "races": 5,
     "green_laps": 4340
   },
   "Sakhir": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21858760731097876,
-        "deg_s_per_lap": 0.12362139381921815,
+        "offset_s": -0.21847085135359123,
+        "deg_s_per_lap": 0.1236309437851664,
         "laps": 1376
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.09619000898139418,
+        "deg_s_per_lap": 0.09623210798038043,
         "laps": 753
       },
       "HARD": {
-        "offset_s": 0.06916124735181615,
-        "deg_s_per_lap": 0.10370769112465311,
+        "offset_s": 0.06865198097753102,
+        "deg_s_per_lap": 0.10373382841290617,
         "laps": 1596
       }
     },
@@ -553,25 +553,25 @@
       "HARD": 26
     },
     "pit_loss_s": 24.816499999999976,
-    "sc_probability": 0.85,
+    "sc_probability": 0.850259067357513,
     "races": 4,
     "green_laps": 3725
   },
   "Shanghai": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.17364221462247215,
-        "deg_s_per_lap": 0.04939286051187443,
+        "offset_s": -0.17320102615370558,
+        "deg_s_per_lap": 0.04942894719171295,
         "laps": 70
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.07550677940739227,
+        "deg_s_per_lap": 0.07555427465771627,
         "laps": 622
       },
       "HARD": {
-        "offset_s": 0.36800550943119154,
-        "deg_s_per_lap": 0.03653678641652866,
+        "offset_s": 0.3675291759339689,
+        "deg_s_per_lap": 0.03656123347714398,
         "laps": 1734
       }
     },
@@ -581,25 +581,25 @@
       "HARD": 46
     },
     "pit_loss_s": 24.56149999999998,
-    "sc_probability": 0.7857142857142857,
+    "sc_probability": 0.7860843819393042,
     "races": 3,
     "green_laps": 2426
   },
   "Silverstone": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.05457496798769466,
-        "deg_s_per_lap": 0.04912360115246806,
+        "offset_s": -0.05436864104210234,
+        "deg_s_per_lap": 0.04914047751020349,
         "laps": 605
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.0474686174765181,
+        "deg_s_per_lap": 0.04749133162992528,
         "laps": 1737
       },
       "HARD": {
-        "offset_s": 0.048287616085063885,
-        "deg_s_per_lap": 0.044600065277460466,
+        "offset_s": 0.04734988944016249,
+        "deg_s_per_lap": 0.04464819260896702,
         "laps": 684
       }
     },
@@ -609,25 +609,25 @@
       "HARD": 26
     },
     "pit_loss_s": 21.208,
-    "sc_probability": 0.7916666666666666,
+    "sc_probability": 0.7918825561312608,
     "races": 5,
     "green_laps": 3026
   },
   "Spa-Francorchamps": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.5479298900887667,
-        "deg_s_per_lap": 0.07760660378482138,
+        "offset_s": -0.5476971644093949,
+        "deg_s_per_lap": 0.0776256394071829,
         "laps": 491
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.05333935221774661,
+        "deg_s_per_lap": 0.053363275404454916,
         "laps": 1629
       },
       "HARD": {
-        "offset_s": -0.1444271215010315,
-        "deg_s_per_lap": 0.062190610116306964,
+        "offset_s": -0.145091497764478,
+        "deg_s_per_lap": 0.06222470817340049,
         "laps": 1130
       }
     },
@@ -637,25 +637,25 @@
       "HARD": 29
     },
     "pit_loss_s": 19.604,
-    "sc_probability": 0.6818181818181818,
+    "sc_probability": 0.682053697597739,
     "races": 5,
     "green_laps": 3250
   },
   "Spielberg": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.10999281890331195,
-        "deg_s_per_lap": 0.04751779444612358,
+        "offset_s": -0.10964255103114931,
+        "deg_s_per_lap": 0.04754644434396835,
         "laps": 192
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.061494286502398285,
+        "deg_s_per_lap": 0.06151153602117267,
         "laps": 2414
       },
       "HARD": {
-        "offset_s": 0.05366998906859701,
-        "deg_s_per_lap": 0.059245866881015415,
+        "offset_s": 0.05335063761302895,
+        "deg_s_per_lap": 0.059262257087535394,
         "laps": 2783
       }
     },
@@ -665,25 +665,25 @@
       "HARD": 32
     },
     "pit_loss_s": 21.484999999999985,
-    "sc_probability": 0.8076923076923077,
+    "sc_probability": 0.80789159027501,
     "races": 5,
     "green_laps": 5389
   },
   "Suzuka": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.2475235368441141,
-        "deg_s_per_lap": 0.06096394179966744,
+        "offset_s": -0.24715717892835387,
+        "deg_s_per_lap": 0.060993907770558076,
         "laps": 166
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.06151421459954208,
+        "deg_s_per_lap": 0.06154305604091531,
         "laps": 1283
       },
       "HARD": {
-        "offset_s": 0.08734465534974076,
-        "deg_s_per_lap": 0.057588903955098684,
+        "offset_s": 0.08690461392849698,
+        "deg_s_per_lap": 0.05761148838252427,
         "laps": 1910
       }
     },
@@ -693,25 +693,25 @@
       "HARD": 32
     },
     "pit_loss_s": 23.779500000000013,
-    "sc_probability": 0.6111111111111112,
+    "sc_probability": 0.6113989637305699,
     "races": 5,
     "green_laps": 3359
   },
   "São Paulo": {
     "compounds": {
       "SOFT": {
-        "offset_s": 0.4478549611978829,
-        "deg_s_per_lap": 0.012805973166285522,
+        "offset_s": 0.44794039942628017,
+        "deg_s_per_lap": 0.012812961522084495,
         "laps": 2027
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.05612524290248962,
+        "deg_s_per_lap": 0.05614946453214587,
         "laps": 1604
       },
       "HARD": {
-        "offset_s": -0.02624803512207219,
-        "deg_s_per_lap": 0.03599717617751398,
+        "offset_s": -0.028487012397563634,
+        "deg_s_per_lap": 0.03611208813203623,
         "laps": 54
       }
     },
@@ -721,25 +721,25 @@
       "HARD": 28
     },
     "pit_loss_s": 22.72,
-    "sc_probability": 0.75,
+    "sc_probability": 0.7502590673575129,
     "races": 5,
     "green_laps": 3685
   },
   "Yas Island": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.1759069410943605,
-        "deg_s_per_lap": 0.06056108677076819,
+        "offset_s": -0.17547851427551694,
+        "deg_s_per_lap": 0.060596129621024605,
         "laps": 84
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.07978526569882882,
+        "deg_s_per_lap": 0.07981380193976424,
         "laps": 1301
       },
       "HARD": {
-        "offset_s": 0.27932068434667656,
-        "deg_s_per_lap": 0.05036970832852193,
+        "offset_s": 0.27898838762125217,
+        "deg_s_per_lap": 0.050386762930468024,
         "laps": 2659
       }
     },
@@ -749,25 +749,25 @@
       "HARD": 41
     },
     "pit_loss_s": 23.327999999999975,
-    "sc_probability": 0.55,
+    "sc_probability": 0.550259067357513,
     "races": 4,
     "green_laps": 4044
   },
   "Zandvoort": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.015143419283619328,
-        "deg_s_per_lap": 0.03243712920442014,
+        "offset_s": -0.015039688127881312,
+        "deg_s_per_lap": 0.03244561381648823,
         "laps": 1599
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.04549371240079002,
+        "deg_s_per_lap": 0.04551825241384924,
         "laps": 1578
       },
       "HARD": {
-        "offset_s": 0.013195367494530532,
-        "deg_s_per_lap": 0.03495553038364112,
+        "offset_s": 0.012784662168036344,
+        "deg_s_per_lap": 0.03497660918257166,
         "laps": 2075
       }
     },
@@ -777,26 +777,26 @@
       "HARD": 44
     },
     "pit_loss_s": 22.276999999999987,
-    "sc_probability": 0.6875,
+    "sc_probability": 0.6878238341968912,
     "races": 5,
     "green_laps": 5252
   },
   "Hockenheim": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -805,26 +805,26 @@
       "HARD": 42
     },
     "pit_loss_s": 17.0,
-    "sc_probability": 0.875,
+    "sc_probability": 0.8756476683937824,
     "races": 0,
     "green_laps": 0
   },
   "Sochi": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -833,26 +833,26 @@
       "HARD": 42
     },
     "pit_loss_s": 25.0,
-    "sc_probability": 0.5833333333333334,
+    "sc_probability": 0.5837651122625216,
     "races": 0,
     "green_laps": 0
   },
   "Mugello": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -861,26 +861,26 @@
       "HARD": 42
     },
     "pit_loss_s": 22.0,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8341968911917098,
     "races": 0,
     "green_laps": 0
   },
   "Nürburgring": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -889,26 +889,26 @@
       "HARD": 42
     },
     "pit_loss_s": 21.0,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8341968911917098,
     "races": 0,
     "green_laps": 0
   },
   "Portimão": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -917,26 +917,26 @@
       "HARD": 42
     },
     "pit_loss_s": 20.0,
-    "sc_probability": 0.625,
+    "sc_probability": 0.6256476683937824,
     "races": 0,
     "green_laps": 0
   },
   "Istanbul": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -945,26 +945,26 @@
       "HARD": 42
     },
     "pit_loss_s": 22.0,
-    "sc_probability": 0.625,
+    "sc_probability": 0.6256476683937824,
     "races": 0,
     "green_laps": 0
   },
   "Sakhir Outer": {
     "compounds": {
       "SOFT": {
-        "offset_s": -0.21011959167737496,
-        "deg_s_per_lap": 0.04329629967738374,
+        "offset_s": -0.20960119522657425,
+        "deg_s_per_lap": 0.043338701526194005,
         "laps": 14928
       },
       "MEDIUM": {
         "offset_s": 0.0,
-        "deg_s_per_lap": 0.034868348053435756,
-        "laps": 36763
+        "deg_s_per_lap": 0.034989698418013616,
+        "laps": 37119
       },
       "HARD": {
-        "offset_s": 0.012354744403877191,
-        "deg_s_per_lap": 0.03015195788314887,
-        "laps": 45924
+        "offset_s": 0.009813505196194403,
+        "deg_s_per_lap": 0.030282382951531624,
+        "laps": 46577
       }
     },
     "max_stint": {
@@ -973,7 +973,7 @@
       "HARD": 42
     },
     "pit_loss_s": 21.0,
-    "sc_probability": 0.8333333333333334,
+    "sc_probability": 0.8341968911917098,
     "races": 0,
     "green_laps": 0
   }

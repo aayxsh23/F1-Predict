@@ -6,39 +6,39 @@
     "by_season": {
       "2021": {
         "races": 12,
-        "mae": 3.219,
+        "mae": 3.216,
         "baseline_mae": 3.456,
         "called_the_winner": 0.583
       },
       "2022": {
         "races": 22,
-        "mae": 3.22,
+        "mae": 3.218,
         "baseline_mae": 3.686,
         "called_the_winner": 0.318
       },
       "2023": {
         "races": 22,
-        "mae": 3.169,
+        "mae": 3.166,
         "baseline_mae": 3.688,
         "called_the_winner": 0.818
       },
       "2024": {
         "races": 24,
-        "mae": 2.749,
+        "mae": 2.732,
         "baseline_mae": 2.827,
         "called_the_winner": 0.5
       },
       "2025": {
         "races": 24,
-        "mae": 3.053,
+        "mae": 3.045,
         "baseline_mae": 3.349,
-        "called_the_winner": 0.625
+        "called_the_winner": 0.583
       },
       "2026": {
-        "races": 20,
-        "mae": 3.157,
-        "baseline_mae": 3.356,
-        "called_the_winner": 0.65
+        "races": 21,
+        "mae": 3.096,
+        "baseline_mae": 3.304,
+        "called_the_winner": 0.667
       }
     }
   },
@@ -64,18 +64,18 @@
       },
       "2024": {
         "races": 24,
-        "mae": 2.792,
+        "mae": 2.793,
         "baseline_mae": 2.894
       },
       "2025": {
         "races": 24,
-        "mae": 3.101,
+        "mae": 3.094,
         "baseline_mae": 3.344
       },
       "2026": {
-        "races": 20,
-        "mae": 3.508,
-        "baseline_mae": 3.55
+        "races": 21,
+        "mae": 3.434,
+        "baseline_mae": 3.485
       }
     }
   },
@@ -104,39 +104,39 @@
       },
       "2021": {
         "races": 22,
-        "mae": 0.606,
+        "mae": 0.608,
         "baseline_mae": 0.707,
-        "called_pole": 0.364
+        "called_pole": 0.409
       },
       "2022": {
         "races": 22,
         "mae": 0.88,
         "baseline_mae": 0.968,
-        "called_pole": 0.545
+        "called_pole": 0.5
       },
       "2023": {
         "races": 22,
-        "mae": 1.267,
+        "mae": 1.268,
         "baseline_mae": 1.344,
         "called_pole": 0.545
       },
       "2024": {
         "races": 24,
-        "mae": 0.693,
+        "mae": 0.695,
         "baseline_mae": 0.762,
-        "called_pole": 0.583
+        "called_pole": 0.542
       },
       "2025": {
         "races": 23,
-        "mae": 0.529,
+        "mae": 0.532,
         "baseline_mae": 0.594,
         "called_pole": 0.304
       },
       "2026": {
-        "races": 20,
-        "mae": 0.587,
-        "baseline_mae": 0.651,
-        "called_pole": 0.3
+        "races": 21,
+        "mae": 0.574,
+        "baseline_mae": 0.646,
+        "called_pole": 0.238
       }
     }
   },
@@ -147,28 +147,28 @@
     "by_season": {
       "2022": {
         "races": 12,
-        "mae": 0.634,
+        "mae": 0.635,
         "baseline_mae": 0.758
       },
       "2023": {
         "races": 22,
-        "mae": 0.452,
+        "mae": 0.439,
         "baseline_mae": 0.672
       },
       "2024": {
         "races": 24,
-        "mae": 0.522,
+        "mae": 0.53,
         "baseline_mae": 0.796
       },
       "2025": {
         "races": 24,
-        "mae": 0.481,
+        "mae": 0.483,
         "baseline_mae": 0.649
       },
       "2026": {
-        "races": 20,
-        "mae": 0.896,
-        "baseline_mae": 1.161
+        "races": 21,
+        "mae": 0.899,
+        "baseline_mae": 1.175
       }
     }
   }

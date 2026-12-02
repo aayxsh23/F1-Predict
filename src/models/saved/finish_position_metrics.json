@@ -3,294 +3,294 @@
   "column": "target_finish_position",
   "unit": "places",
   "baseline": "the driver's recent average finish before qualifying (their Sprint result once the Sprint has run), their grid slot after it",
-  "n_rows": 2715,
-  "n_races": 134,
-  "data_through": "2026-11-08",
-  "evaluation": "54 races from 2024-08-25 to 2026-11-08, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
+  "n_rows": 2737,
+  "n_races": 135,
+  "data_through": "2026-11-29",
+  "evaluation": "54 races from 2024-09-01 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
   "stages": {
     "pre_weekend": {
-      "mae": 3.5485,
-      "baseline_mae": 3.6424,
-      "n": 1119,
+      "mae": 3.5529,
+      "baseline_mae": 3.6409,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.1727,
-        -0.0197
+        -0.1691,
+        -0.0118
       ],
-      "mean_race_spearman": 0.6098
+      "mean_race_spearman": 0.6104
     },
     "post_practice": {
-      "mae": 3.5125,
-      "baseline_mae": 3.6424,
-      "n": 1119,
+      "mae": 3.5138,
+      "baseline_mae": 3.6409,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.2101,
-        -0.056
+        -0.205,
+        -0.0523
       ],
-      "mean_race_spearman": 0.6137
+      "mean_race_spearman": 0.6168
     },
     "post_sprint_quali": {
-      "mae": 3.6186,
+      "mae": 3.6045,
       "baseline_mae": 3.8223,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.385,
-        -0.0207
+        -0.3947,
+        -0.0402
       ],
-      "mean_race_spearman": 0.5879
+      "mean_race_spearman": 0.5894
     },
     "post_sprint": {
-      "mae": 3.5405,
+      "mae": 3.505,
       "baseline_mae": 4.4615,
       "n": 312,
       "vs_baseline_ci95": [
-        -1.4043,
-        -0.4688
+        -1.405,
+        -0.5402
       ],
-      "mean_race_spearman": 0.5934
+      "mean_race_spearman": 0.5993
     },
     "post_quali": {
-      "mae": 3.0611,
-      "baseline_mae": 3.3177,
-      "n": 1119,
+      "mae": 3.0474,
+      "baseline_mae": 3.3109,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.3839,
-        -0.1246
+        -0.3962,
+        -0.1379
       ],
-      "mean_race_spearman": 0.6979
+      "mean_race_spearman": 0.6961
     },
     "race_day": {
-      "mae": 3.0751,
-      "baseline_mae": 3.4227,
-      "n": 1119,
+      "mae": 3.0712,
+      "baseline_mae": 3.4148,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.4958,
-        -0.2005
+        -0.4903,
+        -0.2035
       ],
-      "mean_race_spearman": 0.6962
+      "mean_race_spearman": 0.6945
     }
   },
   "all_walk_forward_stages": {
     "pre_weekend": {
-      "mae": 3.5204,
-      "baseline_mae": 3.5983,
-      "n": 2515,
+      "mae": 3.5125,
+      "baseline_mae": 3.5875,
+      "n": 2537,
       "vs_baseline_ci95": [
-        -0.131,
-        -0.0214
+        -0.1282,
+        -0.0212
       ],
-      "mean_race_spearman": 0.606
+      "mean_race_spearman": 0.6087
     },
     "post_practice": {
-      "mae": 3.4901,
-      "baseline_mae": 3.5983,
-      "n": 2515,
+      "mae": 3.4816,
+      "baseline_mae": 3.5875,
+      "n": 2537,
       "vs_baseline_ci95": [
-        -0.1634,
-        -0.0521
+        -0.1601,
+        -0.0513
       ],
-      "mean_race_spearman": 0.6107
+      "mean_race_spearman": 0.614
     },
     "post_sprint_quali": {
-      "mae": 3.5933,
+      "mae": 3.5838,
       "baseline_mae": 3.6851,
       "n": 492,
       "vs_baseline_ci95": [
-        -0.2412,
-        0.05
+        -0.2513,
+        0.0396
       ],
-      "mean_race_spearman": 0.5872
+      "mean_race_spearman": 0.5889
     },
     "post_sprint": {
-      "mae": 3.5927,
+      "mae": 3.5819,
       "baseline_mae": 4.4007,
       "n": 492,
       "vs_baseline_ci95": [
-        -1.2164,
-        -0.4119
+        -1.2177,
+        -0.4339
       ],
-      "mean_race_spearman": 0.5874
+      "mean_race_spearman": 0.5898
     },
     "post_quali": {
-      "mae": 3.1933,
-      "baseline_mae": 3.3787,
-      "n": 2515,
+      "mae": 3.1813,
+      "baseline_mae": 3.3691,
+      "n": 2537,
       "vs_baseline_ci95": [
-        -0.3031,
-        -0.0723
+        -0.2955,
+        -0.0739
       ],
-      "mean_race_spearman": 0.6651
+      "mean_race_spearman": 0.6681
     },
     "race_day": {
-      "mae": 3.1881,
-      "baseline_mae": 3.4839,
-      "n": 2515,
+      "mae": 3.1771,
+      "baseline_mae": 3.4726,
+      "n": 2537,
       "vs_baseline_ci95": [
-        -0.4433,
-        -0.1498
+        -0.4323,
+        -0.1539
       ],
-      "mean_race_spearman": 0.667
+      "mean_race_spearman": 0.6692
     }
   },
   "sprint_weekends": {
     "pre_weekend": {
-      "mae": 3.6564,
+      "mae": 3.6467,
       "baseline_mae": 3.8223,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.3501,
-        0.0135
+        -0.3561,
+        -0.0009
       ],
-      "mean_race_spearman": 0.5915
+      "mean_race_spearman": 0.5892
     },
     "post_practice": {
-      "mae": 3.6206,
+      "mae": 3.6133,
       "baseline_mae": 3.8223,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.3806,
-        -0.0191
+        -0.3856,
+        -0.0319
       ],
-      "mean_race_spearman": 0.5884
+      "mean_race_spearman": 0.5906
     },
     "post_sprint_quali": {
-      "mae": 3.6186,
+      "mae": 3.6045,
       "baseline_mae": 3.8223,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.385,
-        -0.0207
+        -0.3947,
+        -0.0402
       ],
-      "mean_race_spearman": 0.5879
+      "mean_race_spearman": 0.5894
     },
     "post_sprint": {
-      "mae": 3.5405,
+      "mae": 3.505,
       "baseline_mae": 4.4615,
       "n": 312,
       "vs_baseline_ci95": [
-        -1.4043,
-        -0.4688
+        -1.405,
+        -0.5402
       ],
-      "mean_race_spearman": 0.5934
+      "mean_race_spearman": 0.5993
     },
     "post_quali": {
-      "mae": 3.1557,
+      "mae": 3.1425,
       "baseline_mae": 3.516,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.5658,
-        -0.1288
+        -0.5733,
+        -0.1453
       ],
-      "mean_race_spearman": 0.6791
+      "mean_race_spearman": 0.679
     },
     "race_day": {
-      "mae": 3.2003,
+      "mae": 3.1952,
       "baseline_mae": 3.6154,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.6166,
-        -0.1992
+        -0.616,
+        -0.2119
       ],
-      "mean_race_spearman": 0.6755
+      "mean_race_spearman": 0.6773
     }
   },
   "finishers": {
     "pre_weekend": {
-      "mae": 2.6295,
-      "baseline_mae": 2.9802,
-      "n": 944,
+      "mae": 2.6203,
+      "baseline_mae": 2.9719,
+      "n": 943,
       "vs_baseline_ci95": [
-        -0.4642,
-        -0.2474
+        -0.4739,
+        -0.2412
       ],
-      "mean_race_spearman": 0.7434
+      "mean_race_spearman": 0.7438
     },
     "post_practice": {
-      "mae": 2.6061,
-      "baseline_mae": 2.9802,
-      "n": 944,
+      "mae": 2.5946,
+      "baseline_mae": 2.9719,
+      "n": 943,
       "vs_baseline_ci95": [
-        -0.4839,
-        -0.2714
+        -0.4921,
+        -0.2747
       ],
-      "mean_race_spearman": 0.7473
+      "mean_race_spearman": 0.7511
     },
     "post_sprint_quali": {
-      "mae": 2.5806,
+      "mae": 2.5715,
       "baseline_mae": 3.0628,
       "n": 255,
       "vs_baseline_ci95": [
-        -0.7521,
-        -0.2322
+        -0.7611,
+        -0.2429
       ],
-      "mean_race_spearman": 0.7396
+      "mean_race_spearman": 0.7403
     },
     "post_sprint": {
-      "mae": 2.5217,
+      "mae": 2.5051,
       "baseline_mae": 3.902,
       "n": 255,
       "vs_baseline_ci95": [
-        -1.8482,
-        -0.9484
+        -1.8431,
+        -0.9877
       ],
-      "mean_race_spearman": 0.7429
+      "mean_race_spearman": 0.7409
     },
     "post_quali": {
-      "mae": 2.1489,
-      "baseline_mae": 2.7331,
-      "n": 944,
+      "mae": 2.1218,
+      "baseline_mae": 2.7179,
+      "n": 943,
       "vs_baseline_ci95": [
-        -0.7428,
-        -0.4316
+        -0.7545,
+        -0.4468
       ],
-      "mean_race_spearman": 0.8194
+      "mean_race_spearman": 0.8202
     },
     "race_day": {
-      "mae": 2.1627,
-      "baseline_mae": 2.8549,
-      "n": 944,
+      "mae": 2.1466,
+      "baseline_mae": 2.8388,
+      "n": 943,
       "vs_baseline_ci95": [
-        -0.8673,
-        -0.5219
+        -0.8607,
+        -0.5228
       ],
-      "mean_race_spearman": 0.8198
+      "mean_race_spearman": 0.8194
     }
   },
   "segments": {
     "stage": "post_quali",
     "era_start_rounds_1_4": {
-      "mae": 3.6283,
+      "mae": 3.6121,
       "baseline_mae": 3.3823,
       "rows": 88,
       "races": 4
     },
     "wet_forecast_1mm": {
-      "mae": 3.6966,
+      "mae": 3.6717,
       "baseline_mae": 4.2143,
       "rows": 84,
       "races": 4
     },
     "street_circuit": {
-      "mae": 3.3093,
+      "mae": 3.3114,
       "baseline_mae": 3.5389,
       "rows": 374,
       "races": 18
     },
     "sprint_weekend": {
-      "mae": 3.2496,
+      "mae": 3.2301,
       "baseline_mae": 3.516,
       "rows": 312,
       "races": 15
     },
     "rookie_first_10_starts": {
-      "mae": 3.1272,
-      "baseline_mae": 3.4521,
-      "rows": 73,
-      "races": 31
+      "mae": 3.0785,
+      "baseline_mae": 3.4189,
+      "rows": 74,
+      "races": 32
     },
     "new_to_team_this_season": {
-      "mae": 3.0782,
-      "baseline_mae": 3.5497,
-      "rows": 302,
+      "mae": 3.0617,
+      "baseline_mae": 3.5512,
+      "rows": 303,
       "races": 54
     }
   },
@@ -338,127 +338,127 @@
   },
   "params_tuned_at": "2026-10-11T06:16:19+00:00",
   "top_features": {
-    "driver_recent_form": 1.8448,
-    "team_recent_form": 0.5866,
-    "grid_position": 0.5289,
-    "team_quali_pace": 0.4716,
-    "grid_x_circuit_grid_order": 0.4694,
-    "grid_vs_expected_position": 0.2854,
-    "team_track_type_form": 0.1954,
-    "driver_positions_gained_form": 0.1776,
-    "practice_pace": 0.1332,
-    "driver_track_form": 0.1065
+    "driver_recent_form": 1.8078,
+    "team_recent_form": 0.6644,
+    "grid_position": 0.5609,
+    "grid_x_circuit_grid_order": 0.4536,
+    "team_quali_pace": 0.4373,
+    "grid_vs_expected_position": 0.2681,
+    "team_track_type_form": 0.197,
+    "driver_positions_gained_form": 0.1683,
+    "driver_track_form": 0.1381,
+    "practice_pace": 0.1314
   },
-  "trained_at": "2026-11-24T14:40:26+00:00",
+  "trained_at": "2026-12-02T01:11:40+00:00",
   "model_only_stages": {
     "pre_weekend": {
-      "mae": 3.5485,
-      "baseline_mae": 3.6424,
-      "n": 1119,
+      "mae": 3.5529,
+      "baseline_mae": 3.6409,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.1727,
-        -0.0197
+        -0.1691,
+        -0.0118
       ],
-      "mean_race_spearman": 0.6098
+      "mean_race_spearman": 0.6104
     },
     "post_practice": {
-      "mae": 3.5125,
-      "baseline_mae": 3.6424,
-      "n": 1119,
+      "mae": 3.5138,
+      "baseline_mae": 3.6409,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.2101,
-        -0.056
+        -0.205,
+        -0.0523
       ],
-      "mean_race_spearman": 0.6137
+      "mean_race_spearman": 0.6168
     },
     "post_sprint_quali": {
-      "mae": 3.6186,
+      "mae": 3.6045,
       "baseline_mae": 3.8223,
       "n": 312,
       "vs_baseline_ci95": [
-        -0.385,
-        -0.0207
+        -0.3947,
+        -0.0402
       ],
-      "mean_race_spearman": 0.5879
+      "mean_race_spearman": 0.5894
     },
     "post_sprint": {
-      "mae": 3.6185,
+      "mae": 3.6024,
       "baseline_mae": 4.4615,
       "n": 312,
       "vs_baseline_ci95": [
-        -1.3715,
-        -0.3487
+        -1.3731,
+        -0.3827
       ],
-      "mean_race_spearman": 0.5876
+      "mean_race_spearman": 0.5903
     },
     "post_quali": {
-      "mae": 3.1629,
-      "baseline_mae": 3.3177,
-      "n": 1119,
+      "mae": 3.1558,
+      "baseline_mae": 3.3109,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.307,
-        0.0024
+        -0.3142,
+        -0.0069
       ],
-      "mean_race_spearman": 0.686
+      "mean_race_spearman": 0.6875
     },
     "race_day": {
-      "mae": 3.1495,
-      "baseline_mae": 3.4227,
-      "n": 1119,
+      "mae": 3.1478,
+      "baseline_mae": 3.4148,
+      "n": 1121,
       "vs_baseline_ci95": [
-        -0.4567,
-        -0.0946
+        -0.4493,
+        -0.096
       ],
-      "mean_race_spearman": 0.6888
+      "mean_race_spearman": 0.6889
     }
   },
   "blends": {
     "finish_grid": {
-      "weight": 0.45,
+      "weight": 0.5,
       "front_weight": 0.7,
       "held_out": {
         "post_quali": {
-          "n": 1119,
-          "mae_model": 3.1629,
-          "mae_blend": 3.0611,
+          "n": 1121,
+          "mae_model": 3.1558,
+          "mae_blend": 3.0474,
           "blend_minus_model_ci95": [
-            -0.1414,
-            -0.0634
+            -0.1478,
+            -0.0692
           ],
-          "winner_pred_model": 0.519,
-          "podium_pred_model": 1.981,
-          "winner_pred": 0.611,
-          "podium_pred": 2.019
+          "winner_pred_model": 0.5,
+          "podium_pred_model": 2.074,
+          "winner_pred": 0.593,
+          "podium_pred": 2.0
         },
         "race_day": {
-          "n": 1119,
-          "mae_model": 3.1495,
-          "mae_blend": 3.0751,
+          "n": 1121,
+          "mae_model": 3.1478,
+          "mae_blend": 3.0712,
           "blend_minus_model_ci95": [
-            -0.1179,
-            -0.0308
+            -0.1214,
+            -0.0291
           ],
-          "winner_pred_model": 0.519,
-          "podium_pred_model": 1.981,
-          "winner_pred": 0.593,
+          "winner_pred_model": 0.5,
+          "podium_pred_model": 2.037,
+          "winner_pred": 0.574,
           "podium_pred": 2.0
         }
       }
     },
     "finish_sprint": {
-      "weight": 0.1,
+      "weight": 0.15,
       "held_out": {
         "post_sprint": {
           "n": 312,
-          "mae_model": 3.6185,
-          "mae_blend": 3.5405,
+          "mae_model": 3.6024,
+          "mae_blend": 3.505,
           "blend_minus_model_ci95": [
-            -0.1422,
-            -0.016
+            -0.195,
+            -0.0063
           ],
-          "winner_pred_model": 0.4,
-          "podium_pred_model": 1.533,
-          "winner_pred": 0.4,
+          "winner_pred_model": 0.333,
+          "podium_pred_model": 1.6,
+          "winner_pred": 0.467,
           "podium_pred": 1.667
         }
       }
