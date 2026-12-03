@@ -5,7 +5,7 @@
   "event_name": "Abu Dhabi Grand Prix",
   "country": "United Arab Emirates",
   "race_start_utc": "2026-12-06T13:00:00",
-  "generated_at": "2026-12-02T01:28:49.341647+00:00",
+  "generated_at": "2026-12-03T06:29:00.437152+00:00",
   "stage": "pre_weekend",
   "sessions": [],
   "session_label": "Before practice",
@@ -16,10 +16,6 @@
     "grid": false
   },
   "model_trained_at": "2026-12-02T01:11:40+00:00",
-  "lineup_changes": [
-    "OCO joins (Haas F1 Team)",
-    "CAM not entered"
-  ],
   "race": {
     "laps": 58,
     "expected_duration_s": 5341.6295,
@@ -39,10 +35,10 @@
       "predicted_qualifying_gap_pct": 0.6804,
       "predicted_qualifying_gap": 0.3315,
       "predicted_quali_lap_s": 82.5385,
-      "predicted_finish_position": 2.9656,
+      "predicted_finish_position": 2.9496,
       "predicted_quali_to_race_delta": 0.7872,
-      "predicted_race_gap_pct": 0.3343,
-      "predicted_race_time_gap": 4.4656,
+      "predicted_race_gap_pct": 0.313,
+      "predicted_race_time_gap": 3.5522,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -54,7 +50,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -70,7 +66,7 @@
         "team_reliability": 0.9663,
         "team_track_type_form": 5.5364,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.7502,
         "grid_vs_expected_position": null,
@@ -103,12 +99,12 @@
             {
               "feature": "team_recent_form",
               "value": 4.9814,
-              "shap": -0.0517
+              "shap": -0.0523
             },
             {
               "feature": "driver_recent_form",
               "value": 3.8395,
-              "shap": -0.0517
+              "shap": -0.0518
             },
             {
               "feature": "driver_quali_rating",
@@ -138,12 +134,12 @@
             {
               "feature": "practice_pace",
               "value": null,
-              "shap": -0.0092
+              "shap": -0.0094
             }
           ]
         },
         "finish_position": {
-          "predicted_value": 2.966,
+          "predicted_value": 2.95,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -154,7 +150,7 @@
             {
               "feature": "team_recent_form",
               "value": 4.9814,
-              "shap": -1.1483
+              "shap": -1.1543
             },
             {
               "feature": "driver_track_form",
@@ -255,58 +251,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.334,
-          "base_value": 0.709,
+          "predicted_value": 0.313,
+          "base_value": 0.706,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 3.8395,
-              "shap": -0.2912
+              "shap": -0.2918
             },
             {
               "feature": "team_quali_pace",
               "value": 0.9843,
-              "shap": -0.0819
+              "shap": -0.0778
             },
             {
               "feature": "driver_track_form",
               "value": 2.2041,
-              "shap": -0.0775
+              "shap": -0.0776
             },
             {
               "feature": "team_track_type_form",
               "value": 5.5364,
-              "shap": -0.0465
+              "shap": -0.0525
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": -0.7502,
-              "shap": -0.0449
+              "shap": -0.047
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.041
+              "shap": 0.0411
             },
             {
               "feature": "driver_positions_gained_form",
               "value": 2.7182,
-              "shap": 0.0368
+              "shap": 0.0341
             },
             {
               "feature": "team_reliability",
               "value": 0.9663,
-              "shap": 0.0325
+              "shap": 0.0323
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0303
+              "shap": 0.0284
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.0251
+              "shap": 0.0263
             }
           ]
         }
@@ -324,10 +320,10 @@
       "predicted_qualifying_gap_pct": 0.322,
       "predicted_qualifying_gap": 0.0368,
       "predicted_quali_lap_s": 82.2438,
-      "predicted_finish_position": 3.2595,
+      "predicted_finish_position": 3.2435,
       "predicted_quali_to_race_delta": 0.6715,
-      "predicted_race_gap_pct": 0.3402,
-      "predicted_race_time_gap": 4.7808,
+      "predicted_race_gap_pct": 0.3164,
+      "predicted_race_time_gap": 3.7338,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -339,7 +335,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -355,7 +351,7 @@
         "team_reliability": 0.946,
         "team_track_type_form": 4.1412,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.5366,
         "grid_vs_expected_position": null,
@@ -388,12 +384,12 @@
             {
               "feature": "driver_recent_form",
               "value": 2.9236,
-              "shap": -0.094
+              "shap": -0.0942
             },
             {
               "feature": "team_recent_form",
               "value": 4.1866,
-              "shap": -0.0459
+              "shap": -0.0466
             },
             {
               "feature": "longest_straight_m",
@@ -423,12 +419,12 @@
             {
               "feature": "practice_pace",
               "value": null,
-              "shap": -0.0106
+              "shap": -0.0108
             }
           ]
         },
         "finish_position": {
-          "predicted_value": 3.26,
+          "predicted_value": 3.243,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -439,7 +435,7 @@
             {
               "feature": "team_recent_form",
               "value": 4.1866,
-              "shap": -1.2214
+              "shap": -1.2274
             },
             {
               "feature": "team_quali_pace",
@@ -540,58 +536,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.34,
-          "base_value": 0.753,
+          "predicted_value": 0.316,
+          "base_value": 0.745,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 2.9236,
-              "shap": -0.299
+              "shap": -0.3012
             },
             {
               "feature": "team_quali_pace",
               "value": 0.3672,
-              "shap": -0.1592
+              "shap": -0.1559
             },
             {
               "feature": "team_track_type_form",
               "value": 4.1412,
-              "shap": -0.0487
+              "shap": -0.0553
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0366
+              "shap": 0.0368
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.035
+              "shap": 0.0363
             },
             {
               "feature": "team_recent_form",
               "value": 4.1866,
-              "shap": -0.0272
+              "shap": -0.0274
             },
             {
               "feature": "team_reliability",
               "value": 0.946,
-              "shap": -0.0245
+              "shap": -0.025
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0241
+              "shap": 0.0223
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0214
+              "shap": 0.0215
             },
             {
               "feature": "team_race_pace",
               "value": 4.0358,
-              "shap": -0.0201
+              "shap": -0.0199
             }
           ]
         }
@@ -609,9 +605,9 @@
       "predicted_qualifying_gap_pct": 0.2772,
       "predicted_qualifying_gap": 0.0,
       "predicted_quali_lap_s": 82.207,
-      "predicted_finish_position": 4.0456,
+      "predicted_finish_position": 4.0296,
       "predicted_quali_to_race_delta": 0.7242,
-      "predicted_race_gap_pct": 0.2507,
+      "predicted_race_gap_pct": 0.2465,
       "predicted_race_time_gap": 0.0,
       "feature_row": {
         "is_street_circuit": 0.0,
@@ -624,7 +620,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -640,7 +636,7 @@
         "team_reliability": 0.946,
         "team_track_type_form": 4.1412,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.5366,
         "grid_vs_expected_position": null,
@@ -673,12 +669,12 @@
             {
               "feature": "driver_recent_form",
               "value": 6.2245,
-              "shap": -0.0493
+              "shap": -0.0494
             },
             {
               "feature": "team_recent_form",
               "value": 4.1866,
-              "shap": -0.0453
+              "shap": -0.046
             },
             {
               "feature": "longest_straight_m",
@@ -693,12 +689,12 @@
             {
               "feature": "team_track_type_form",
               "value": 4.1412,
-              "shap": -0.0235
+              "shap": -0.0236
             },
             {
               "feature": "practice_pace",
               "value": null,
-              "shap": -0.0125
+              "shap": -0.0128
             },
             {
               "feature": "expected_stops",
@@ -713,7 +709,7 @@
           ]
         },
         "finish_position": {
-          "predicted_value": 4.046,
+          "predicted_value": 4.03,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -724,7 +720,7 @@
             {
               "feature": "team_recent_form",
               "value": 4.1866,
-              "shap": -1.0758
+              "shap": -1.0818
             },
             {
               "feature": "team_quali_pace",
@@ -825,53 +821,53 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.251,
-          "base_value": 0.717,
+          "predicted_value": 0.246,
+          "base_value": 0.713,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 6.2245,
-              "shap": -0.2679
+              "shap": -0.2687
             },
             {
               "feature": "team_quali_pace",
               "value": 0.3672,
-              "shap": -0.1706
+              "shap": -0.1668
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -1.2572,
-              "shap": -0.0642
+              "shap": -0.0619
             },
             {
               "feature": "team_track_type_form",
               "value": 4.1412,
-              "shap": -0.0482
+              "shap": -0.0512
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0426
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": 0.0303
+              "shap": 0.0428
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.0299
+              "shap": 0.0312
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": 0.0284
             },
             {
               "feature": "team_reliability",
               "value": 0.946,
-              "shap": -0.0257
+              "shap": -0.026
             },
             {
               "feature": "team_recent_form",
               "value": 4.1866,
-              "shap": -0.023
+              "shap": -0.0232
             },
             {
               "feature": "rain_race_frequency",
@@ -894,10 +890,10 @@
       "predicted_qualifying_gap_pct": 0.6234,
       "predicted_qualifying_gap": 0.2846,
       "predicted_quali_lap_s": 82.4916,
-      "predicted_finish_position": 4.2863,
+      "predicted_finish_position": 4.2703,
       "predicted_quali_to_race_delta": 0.7043,
-      "predicted_race_gap_pct": 0.5655,
-      "predicted_race_time_gap": 16.8155,
+      "predicted_race_gap_pct": 0.5406,
+      "predicted_race_time_gap": 15.7097,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -909,7 +905,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -925,7 +921,7 @@
         "team_reliability": 0.9462,
         "team_track_type_form": 5.6588,
         "team_upgrades_recent": 4.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.1513,
         "grid_vs_expected_position": null,
@@ -958,12 +954,12 @@
             {
               "feature": "team_recent_form",
               "value": 5.8984,
-              "shap": -0.0489
+              "shap": -0.0492
             },
             {
               "feature": "driver_recent_form",
               "value": 5.5287,
-              "shap": -0.0366
+              "shap": -0.0367
             },
             {
               "feature": "driver_quali_rating",
@@ -998,7 +994,7 @@
           ]
         },
         "finish_position": {
-          "predicted_value": 4.286,
+          "predicted_value": 4.27,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -1009,7 +1005,7 @@
             {
               "feature": "team_recent_form",
               "value": 5.8984,
-              "shap": -1.1385
+              "shap": -1.1445
             },
             {
               "feature": "team_track_type_form",
@@ -1110,58 +1106,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.566,
-          "base_value": 0.721,
+          "predicted_value": 0.541,
+          "base_value": 0.717,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 5.5287,
-              "shap": -0.2586
+              "shap": -0.2594
             },
             {
               "feature": "team_quali_pace",
               "value": 1.0569,
-              "shap": 0.0962
+              "shap": 0.0928
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0443
-            },
-            {
-              "feature": "driver_positions_gained_form",
-              "value": -1.0603,
-              "shap": -0.0414
+              "shap": 0.0445
             },
             {
               "feature": "team_track_type_form",
               "value": 5.6588,
-              "shap": -0.0408
+              "shap": -0.0439
+            },
+            {
+              "feature": "driver_positions_gained_form",
+              "value": -1.0603,
+              "shap": -0.0393
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0322
+              "shap": 0.0323
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0311
+              "shap": 0.0289
             },
             {
               "feature": "team_reliability",
               "value": 0.9462,
-              "shap": -0.0239
+              "shap": -0.0242
             },
             {
               "feature": "team_recent_form",
               "value": 5.8984,
-              "shap": -0.019
+              "shap": -0.0191
             },
             {
               "feature": "driver_track_form",
               "value": 3.8153,
-              "shap": 0.0184
+              "shap": 0.0186
             }
           ]
         }
@@ -1179,10 +1175,10 @@
       "predicted_qualifying_gap_pct": 0.7604,
       "predicted_qualifying_gap": 0.3972,
       "predicted_quali_lap_s": 82.6042,
-      "predicted_finish_position": 4.6639,
+      "predicted_finish_position": 4.6479,
       "predicted_quali_to_race_delta": 0.7043,
-      "predicted_race_gap_pct": 0.6378,
-      "predicted_race_time_gap": 20.6774,
+      "predicted_race_gap_pct": 0.6222,
+      "predicted_race_time_gap": 20.0685,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -1194,7 +1190,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -1210,7 +1206,7 @@
         "team_reliability": 0.9484,
         "team_track_type_form": 6.0551,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.1864,
         "grid_vs_expected_position": null,
@@ -1243,12 +1239,12 @@
             {
               "feature": "team_recent_form",
               "value": 5.9501,
-              "shap": -0.0486
+              "shap": -0.0492
             },
             {
               "feature": "driver_recent_form",
               "value": 5.7737,
-              "shap": -0.036
+              "shap": -0.0361
             },
             {
               "feature": "longest_straight_m",
@@ -1278,12 +1274,12 @@
             {
               "feature": "practice_pace",
               "value": null,
-              "shap": -0.008
+              "shap": -0.0083
             }
           ]
         },
         "finish_position": {
-          "predicted_value": 4.664,
+          "predicted_value": 4.648,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -1294,7 +1290,7 @@
             {
               "feature": "team_recent_form",
               "value": 5.9501,
-              "shap": -1.1113
+              "shap": -1.1173
             },
             {
               "feature": "driver_track_form",
@@ -1395,58 +1391,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.638,
-          "base_value": 0.725,
+          "predicted_value": 0.622,
+          "base_value": 0.721,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 5.7737,
-              "shap": -0.2683
+              "shap": -0.2692
             },
             {
               "feature": "team_quali_pace",
               "value": 1.1462,
-              "shap": 0.0881
+              "shap": 0.0847
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.044
+              "shap": 0.0442
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0325
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": 0.0319
+              "shap": 0.0326
             },
             {
               "feature": "team_track_type_form",
               "value": 6.0551,
-              "shap": -0.0309
+              "shap": -0.0308
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": 0.0297
             },
             {
               "feature": "team_reliability",
               "value": 0.9484,
-              "shap": -0.024
+              "shap": -0.0244
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.015
+              "shap": 0.0163
             },
             {
               "feature": "team_recent_form",
               "value": 5.9501,
-              "shap": -0.0141
+              "shap": -0.0142
             },
             {
               "feature": "driver_dnf_rate",
               "value": 0.0975,
-              "shap": 0.0127
+              "shap": 0.0125
             }
           ]
         }
@@ -1464,10 +1460,10 @@
       "predicted_qualifying_gap_pct": 0.8643,
       "predicted_qualifying_gap": 0.4826,
       "predicted_quali_lap_s": 82.6896,
-      "predicted_finish_position": 5.2671,
+      "predicted_finish_position": 5.2511,
       "predicted_quali_to_race_delta": 0.7873,
-      "predicted_race_gap_pct": 0.6877,
-      "predicted_race_time_gap": 23.3429,
+      "predicted_race_gap_pct": 0.6727,
+      "predicted_race_time_gap": 22.766,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -1479,7 +1475,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -1495,7 +1491,7 @@
         "team_reliability": 0.9484,
         "team_track_type_form": 6.0551,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.1864,
         "grid_vs_expected_position": null,
@@ -1523,17 +1519,17 @@
             {
               "feature": "driver_quali_form",
               "value": 1.0024,
-              "shap": -0.2149
+              "shap": -0.2148
             },
             {
               "feature": "team_recent_form",
               "value": 5.9501,
-              "shap": -0.0523
+              "shap": -0.053
             },
             {
               "feature": "driver_recent_form",
               "value": 5.905,
-              "shap": -0.0397
+              "shap": -0.0398
             },
             {
               "feature": "longest_straight_m",
@@ -1568,7 +1564,7 @@
           ]
         },
         "finish_position": {
-          "predicted_value": 5.267,
+          "predicted_value": 5.251,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -1579,7 +1575,7 @@
             {
               "feature": "team_recent_form",
               "value": 5.9501,
-              "shap": -1.048
+              "shap": -1.054
             },
             {
               "feature": "team_track_type_form",
@@ -1680,58 +1676,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.688,
-          "base_value": 0.728,
+          "predicted_value": 0.673,
+          "base_value": 0.723,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 5.905,
-              "shap": -0.256
+              "shap": -0.2569
             },
             {
               "feature": "team_quali_pace",
               "value": 1.1462,
-              "shap": 0.092
+              "shap": 0.0886
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0487
+              "shap": 0.0489
             },
             {
               "feature": "team_track_type_form",
               "value": 6.0551,
-              "shap": -0.0351
+              "shap": -0.0337
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.033
+              "shap": 0.0331
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0281
+              "shap": 0.0259
             },
             {
               "feature": "team_reliability",
               "value": 0.9484,
-              "shap": -0.025
+              "shap": -0.0253
             },
             {
               "feature": "driver_track_form",
               "value": 7.1847,
-              "shap": 0.0206
-            },
-            {
-              "feature": "team_recent_form",
-              "value": 5.9501,
-              "shap": -0.0151
+              "shap": 0.0207
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.015
+              "shap": 0.0162
+            },
+            {
+              "feature": "team_recent_form",
+              "value": 5.9501,
+              "shap": -0.0152
             }
           ]
         }
@@ -1749,10 +1745,10 @@
       "predicted_qualifying_gap_pct": 0.7001,
       "predicted_qualifying_gap": 0.3477,
       "predicted_quali_lap_s": 82.5547,
-      "predicted_finish_position": 5.5739,
+      "predicted_finish_position": 5.5579,
       "predicted_quali_to_race_delta": 0.7873,
-      "predicted_race_gap_pct": 0.6654,
-      "predicted_race_time_gap": 22.1517,
+      "predicted_race_gap_pct": 0.647,
+      "predicted_race_time_gap": 21.3932,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -1764,7 +1760,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -1780,7 +1776,7 @@
         "team_reliability": 0.9663,
         "team_track_type_form": 5.5364,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.7502,
         "grid_vs_expected_position": null,
@@ -1813,7 +1809,7 @@
             {
               "feature": "team_recent_form",
               "value": 4.9814,
-              "shap": -0.0472
+              "shap": -0.0479
             },
             {
               "feature": "driver_quali_rating",
@@ -1823,7 +1819,7 @@
             {
               "feature": "driver_recent_form",
               "value": 6.7532,
-              "shap": -0.0368
+              "shap": -0.037
             },
             {
               "feature": "longest_straight_m",
@@ -1853,7 +1849,7 @@
           ]
         },
         "finish_position": {
-          "predicted_value": 5.574,
+          "predicted_value": 5.558,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -1864,7 +1860,7 @@
             {
               "feature": "team_recent_form",
               "value": 4.9814,
-              "shap": -1.1385
+              "shap": -1.1445
             },
             {
               "feature": "team_quali_pace",
@@ -1965,58 +1961,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.665,
-          "base_value": 0.734,
+          "predicted_value": 0.647,
+          "base_value": 0.729,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 6.7532,
-              "shap": -0.1809
+              "shap": -0.1817
             },
             {
               "feature": "team_track_type_form",
               "value": 5.5364,
-              "shap": -0.0529
+              "shap": -0.0587
             },
             {
               "feature": "team_reliability",
               "value": 0.9663,
-              "shap": 0.0503
-            },
-            {
-              "feature": "team_quali_pace",
-              "value": 0.9843,
-              "shap": -0.0429
+              "shap": 0.0501
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0401
+              "shap": 0.0403
             },
             {
-              "feature": "team_recent_form",
-              "value": 4.9814,
-              "shap": -0.034
+              "feature": "team_quali_pace",
+              "value": 0.9843,
+              "shap": -0.039
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.033
+              "shap": 0.0343
             },
             {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": 0.0238
+              "feature": "team_recent_form",
+              "value": 4.9814,
+              "shap": -0.0342
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0232
+              "shap": 0.0233
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": 0.022
             },
             {
               "feature": "driver_positions_gained_form",
               "value": 1.193,
-              "shap": 0.0231
+              "shap": 0.0208
             }
           ]
         }
@@ -2034,10 +2030,10 @@
       "predicted_qualifying_gap_pct": 0.8482,
       "predicted_qualifying_gap": 0.4694,
       "predicted_quali_lap_s": 82.6764,
-      "predicted_finish_position": 5.609,
+      "predicted_finish_position": 5.593,
       "predicted_quali_to_race_delta": 0.7559,
-      "predicted_race_gap_pct": 0.679,
-      "predicted_race_time_gap": 22.8782,
+      "predicted_race_gap_pct": 0.6543,
+      "predicted_race_time_gap": 21.7832,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -2049,7 +2045,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -2065,7 +2061,7 @@
         "team_reliability": 0.9462,
         "team_track_type_form": 5.6588,
         "team_upgrades_recent": 4.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.1513,
         "grid_vs_expected_position": null,
@@ -2098,7 +2094,7 @@
             {
               "feature": "team_recent_form",
               "value": 5.8984,
-              "shap": -0.0532
+              "shap": -0.0537
             },
             {
               "feature": "longest_straight_m",
@@ -2108,7 +2104,7 @@
             {
               "feature": "driver_recent_form",
               "value": 7.4028,
-              "shap": -0.0368
+              "shap": -0.037
             },
             {
               "feature": "team_track_type_form",
@@ -2133,12 +2129,12 @@
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0136
+              "shap": -0.0135
             }
           ]
         },
         "finish_position": {
-          "predicted_value": 5.609,
+          "predicted_value": 5.593,
           "base_value": 9.022,
           "top_contributions": [
             {
@@ -2149,7 +2145,7 @@
             {
               "feature": "team_recent_form",
               "value": 5.8984,
-              "shap": -1.0969
+              "shap": -1.1029
             },
             {
               "feature": "team_track_type_form",
@@ -2250,33 +2246,33 @@
           ]
         },
         "race_time": {
-          "predicted_value": 0.679,
-          "base_value": 0.727,
+          "predicted_value": 0.654,
+          "base_value": 0.722,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 7.4028,
-              "shap": -0.1471
+              "shap": -0.1476
             },
             {
               "feature": "team_quali_pace",
               "value": 1.0569,
-              "shap": 0.0854
+              "shap": 0.082
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0508
+              "shap": 0.051
             },
             {
               "feature": "team_track_type_form",
               "value": 5.6588,
-              "shap": -0.0453
+              "shap": -0.048
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.6765,
-              "shap": -0.0441
+              "shap": -0.042
             },
             {
               "feature": "rain_race_frequency",
@@ -2286,22 +2282,22 @@
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0299
+              "shap": 0.0277
             },
             {
               "feature": "team_reliability",
               "value": 0.9462,
-              "shap": -0.0248
+              "shap": -0.0251
             },
             {
               "feature": "team_recent_form",
               "value": 5.8984,
-              "shap": -0.0219
+              "shap": -0.022
             },
             {
               "feature": "driver_dnf_rate",
               "value": 0.0687,
-              "shap": 0.014
+              "shap": 0.0143
             }
           ]
         }
@@ -2316,13 +2312,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 1.54,
-      "predicted_qualifying_gap": 1.0381,
-      "predicted_quali_lap_s": 83.2451,
+      "predicted_qualifying_gap_pct": 1.5405,
+      "predicted_qualifying_gap": 1.0385,
+      "predicted_quali_lap_s": 83.2455,
       "predicted_finish_position": 8.716,
       "predicted_quali_to_race_delta": 0.7169,
-      "predicted_race_gap_pct": 1.4688,
-      "predicted_race_time_gap": 65.0664,
+      "predicted_race_gap_pct": 1.4224,
+      "predicted_race_time_gap": 62.8122,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -2334,7 +2330,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -2350,7 +2346,7 @@
         "team_reliability": 0.8261,
         "team_track_type_form": 11.8237,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -1.2154,
         "grid_vs_expected_position": null,
@@ -2388,7 +2384,7 @@
             {
               "feature": "driver_recent_form",
               "value": 8.3988,
-              "shap": -0.022
+              "shap": -0.0223
             },
             {
               "feature": "expected_stops",
@@ -2398,7 +2394,7 @@
             {
               "feature": "driver_track_form",
               "value": 17.5882,
-              "shap": 0.0148
+              "shap": 0.0147
             },
             {
               "feature": "driver_quali_vs_teammate_form",
@@ -2418,7 +2414,7 @@
             {
               "feature": "team_recent_form",
               "value": 12.0416,
-              "shap": 0.0104
+              "shap": 0.0099
             }
           ]
         },
@@ -2439,7 +2435,7 @@
             {
               "feature": "team_recent_form",
               "value": 12.0416,
-              "shap": 0.1891
+              "shap": 0.1913
             },
             {
               "feature": "driver_track_form",
@@ -2535,58 +2531,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 1.469,
-          "base_value": 0.98,
+          "predicted_value": 1.422,
+          "base_value": 0.949,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 1.822,
-              "shap": 0.0974
+              "shap": 0.098
             },
             {
               "feature": "team_race_pace",
               "value": 6.2858,
-              "shap": 0.0619
+              "shap": 0.0631
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0615
+              "shap": 0.0631
             },
             {
               "feature": "driver_recent_form",
               "value": 8.3988,
-              "shap": -0.057
+              "shap": -0.0581
             },
             {
               "feature": "team_track_type_form",
               "value": 11.8237,
-              "shap": 0.0467
+              "shap": 0.0485
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0441
+              "shap": 0.0431
             },
             {
               "feature": "driver_positions_gained_form",
               "value": 2.2665,
-              "shap": 0.0437
+              "shap": 0.0403
             },
             {
               "feature": "driver_track_form",
               "value": 17.5882,
-              "shap": 0.0371
+              "shap": 0.0366
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0334
+              "shap": 0.0344
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": 0.0294
+              "shap": 0.0338
             }
           ]
         }
@@ -2601,13 +2597,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 1.7592,
-      "predicted_qualifying_gap": 1.2183,
-      "predicted_quali_lap_s": 83.4253,
+      "predicted_qualifying_gap_pct": 1.7612,
+      "predicted_qualifying_gap": 1.22,
+      "predicted_quali_lap_s": 83.427,
       "predicted_finish_position": 11.2777,
       "predicted_quali_to_race_delta": 0.6343,
-      "predicted_race_gap_pct": 1.8964,
-      "predicted_race_time_gap": 87.9072,
+      "predicted_race_gap_pct": 1.8653,
+      "predicted_race_time_gap": 86.4703,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -2619,7 +2615,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -2635,7 +2631,7 @@
         "team_reliability": 0.9366,
         "team_track_type_form": 12.1097,
         "team_upgrades_recent": 2.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.5625,
         "grid_vs_expected_position": null,
@@ -2652,7 +2648,7 @@
       "season_strength": 11.2777,
       "explanations": {
         "qualifying": {
-          "predicted_value": 1.759,
+          "predicted_value": 1.761,
           "base_value": 1.773,
           "top_contributions": [
             {
@@ -2673,7 +2669,7 @@
             {
               "feature": "driver_recent_form",
               "value": 11.5844,
-              "shap": 0.0246
+              "shap": 0.0249
             },
             {
               "feature": "is_sprint_weekend",
@@ -2681,24 +2677,24 @@
               "shap": 0.0138
             },
             {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": -0.0137
-            },
-            {
               "feature": "driver_quali_vs_teammate_form",
               "value": -0.433,
-              "shap": -0.0135
+              "shap": -0.0136
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": -0.0136
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": -0.5625,
-              "shap": -0.0128
+              "shap": -0.0127
             },
             {
               "feature": "team_track_type_form",
               "value": 12.1097,
-              "shap": -0.012
+              "shap": -0.0121
             },
             {
               "feature": "team_upgrades_recent",
@@ -2724,7 +2720,7 @@
             {
               "feature": "team_recent_form",
               "value": 12.33,
-              "shap": 0.1719
+              "shap": 0.1741
             },
             {
               "feature": "driver_positions_gained_form",
@@ -2820,58 +2816,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 1.896,
-          "base_value": 1.713,
+          "predicted_value": 1.865,
+          "base_value": 1.662,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 11.5844,
-              "shap": 0.074
+              "shap": 0.0811
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0349
+              "shap": 0.0377
             },
             {
               "feature": "team_reliability",
               "value": 0.9366,
-              "shap": -0.0331
+              "shap": -0.0328
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.1977,
-              "shap": -0.0315
+              "shap": -0.0278
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0247
-            },
-            {
-              "feature": "team_recent_form",
-              "value": 12.33,
-              "shap": -0.0242
+              "shap": 0.0269
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0239
-            },
-            {
-              "feature": "teammate_race_pace_gap",
-              "value": -0.5625,
-              "shap": 0.022
+              "shap": 0.0249
             },
             {
               "feature": "team_quali_pace",
               "value": 2.0137,
-              "shap": 0.0203
+              "shap": 0.0244
+            },
+            {
+              "feature": "teammate_race_pace_gap",
+              "value": -0.5625,
+              "shap": 0.0235
+            },
+            {
+              "feature": "team_recent_form",
+              "value": 12.33,
+              "shap": -0.0221
             },
             {
               "feature": "pit_lane_loss_time",
               "value": 21.0,
-              "shap": 0.0195
+              "shap": 0.0197
             }
           ]
         }
@@ -2886,13 +2882,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 1.7054,
-      "predicted_qualifying_gap": 1.1741,
-      "predicted_quali_lap_s": 83.3811,
+      "predicted_qualifying_gap_pct": 1.7073,
+      "predicted_qualifying_gap": 1.1756,
+      "predicted_quali_lap_s": 83.3826,
       "predicted_finish_position": 11.7977,
       "predicted_quali_to_race_delta": 0.7075,
-      "predicted_race_gap_pct": 1.7761,
-      "predicted_race_time_gap": 81.4812,
+      "predicted_race_gap_pct": 1.7484,
+      "predicted_race_time_gap": 80.2259,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -2904,7 +2900,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -2920,7 +2916,7 @@
         "team_reliability": 0.8261,
         "team_track_type_form": 11.8237,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 1.2154,
         "grid_vs_expected_position": null,
@@ -2937,7 +2933,7 @@
       "season_strength": 11.7977,
       "explanations": {
         "qualifying": {
-          "predicted_value": 1.705,
+          "predicted_value": 1.707,
           "base_value": 1.773,
           "top_contributions": [
             {
@@ -2958,17 +2954,12 @@
             {
               "feature": "driver_recent_form",
               "value": 13.2976,
-              "shap": 0.0218
+              "shap": 0.022
             },
             {
               "feature": "driver_quali_vs_teammate_form",
               "value": 0.2898,
-              "shap": 0.0141
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": -0.0139
+              "shap": 0.0143
             },
             {
               "feature": "is_sprint_weekend",
@@ -2976,9 +2967,14 @@
               "shap": 0.0138
             },
             {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": -0.0137
+            },
+            {
               "feature": "team_recent_form",
               "value": 12.0416,
-              "shap": 0.0113
+              "shap": 0.0108
             },
             {
               "feature": "rain_race_frequency",
@@ -2988,7 +2984,7 @@
             {
               "feature": "team_track_type_form",
               "value": 11.8237,
-              "shap": -0.0089
+              "shap": -0.009
             }
           ]
         },
@@ -3017,14 +3013,14 @@
               "shap": 0.146
             },
             {
+              "feature": "team_recent_form",
+              "value": 12.0416,
+              "shap": 0.1107
+            },
+            {
               "feature": "expected_stops",
               "value": 1.4117,
               "shap": 0.1087
-            },
-            {
-              "feature": "team_recent_form",
-              "value": 12.0416,
-              "shap": 0.1085
             },
             {
               "feature": "teammate_race_pace_gap",
@@ -3105,58 +3101,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 1.776,
-          "base_value": 1.548,
+          "predicted_value": 1.748,
+          "base_value": 1.493,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 13.2976,
-              "shap": 0.1217
+              "shap": 0.1305
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -1.3713,
-              "shap": -0.0632
+              "shap": -0.0625
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0426
+              "shap": 0.046
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0377
+              "shap": 0.0393
             },
             {
               "feature": "team_recent_form",
               "value": 12.0416,
-              "shap": -0.0322
+              "shap": -0.0304
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0281
+              "shap": 0.03
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": 1.2154,
-              "shap": 0.0247
-            },
-            {
-              "feature": "pit_lane_loss_time",
-              "value": 21.0,
-              "shap": 0.0194
+              "shap": 0.0237
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": 0.0167
+              "shap": 0.0202
             },
             {
-              "feature": "team_reliability",
-              "value": 0.8261,
-              "shap": 0.0159
+              "feature": "air_temp_forecast",
+              "value": 25.0,
+              "shap": -0.0202
+            },
+            {
+              "feature": "pit_lane_loss_time",
+              "value": 21.0,
+              "shap": 0.0195
             }
           ]
         }
@@ -3171,13 +3167,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 1.6107,
-      "predicted_qualifying_gap": 1.0962,
-      "predicted_quali_lap_s": 83.3032,
+      "predicted_qualifying_gap_pct": 1.6156,
+      "predicted_qualifying_gap": 1.1003,
+      "predicted_quali_lap_s": 83.3073,
       "predicted_finish_position": 11.8357,
       "predicted_quali_to_race_delta": 0.6233,
-      "predicted_race_gap_pct": 2.0387,
-      "predicted_race_time_gap": 95.5083,
+      "predicted_race_gap_pct": 2.0186,
+      "predicted_race_time_gap": 94.659,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -3189,7 +3185,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -3205,7 +3201,7 @@
         "team_reliability": 0.8457,
         "team_track_type_form": 13.7276,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.4329,
         "grid_vs_expected_position": null,
@@ -3222,13 +3218,13 @@
       "season_strength": 11.8357,
       "explanations": {
         "qualifying": {
-          "predicted_value": 1.611,
+          "predicted_value": 1.616,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 1.7755,
-              "shap": -0.1237
+              "shap": -0.1236
             },
             {
               "feature": "driver_quali_rating",
@@ -3238,12 +3234,12 @@
             {
               "feature": "team_recent_form",
               "value": 14.2757,
-              "shap": 0.0491
+              "shap": 0.0505
             },
             {
               "feature": "driver_recent_form",
               "value": 12.9613,
-              "shap": 0.0332
+              "shap": 0.0335
             },
             {
               "feature": "longest_straight_m",
@@ -3253,17 +3249,17 @@
             {
               "feature": "team_track_type_form",
               "value": 13.7276,
-              "shap": 0.0215
+              "shap": 0.0214
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0157
+              "shap": -0.0156
             },
             {
               "feature": "driver_quali_vs_teammate_form",
               "value": -0.3872,
-              "shap": -0.0147
+              "shap": -0.0149
             },
             {
               "feature": "is_sprint_weekend",
@@ -3289,7 +3285,7 @@
             {
               "feature": "team_recent_form",
               "value": 14.2757,
-              "shap": 0.8641
+              "shap": 0.8663
             },
             {
               "feature": "driver_positions_gained_form",
@@ -3390,58 +3386,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 2.039,
-          "base_value": 1.826,
+          "predicted_value": 2.019,
+          "base_value": 1.78,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 12.9613,
-              "shap": 0.0865
+              "shap": 0.0928
             },
             {
               "feature": "team_reliability",
               "value": 0.8457,
-              "shap": 0.0334
-            },
-            {
-              "feature": "driver_positions_gained_form",
-              "value": -2.4705,
-              "shap": -0.0313
-            },
-            {
-              "feature": "rain_race_frequency",
-              "value": 0.0,
-              "shap": 0.0265
+              "shap": 0.0363
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0262
+              "shap": 0.0291
+            },
+            {
+              "feature": "rain_race_frequency",
+              "value": 0.0,
+              "shap": 0.0286
             },
             {
               "feature": "air_temp_forecast",
-              "value": 26.0,
-              "shap": -0.0243
+              "value": 25.0,
+              "shap": -0.0281
+            },
+            {
+              "feature": "driver_positions_gained_form",
+              "value": -2.4705,
+              "shap": -0.0264
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0226
+              "shap": 0.0246
             },
             {
               "feature": "pit_lane_loss_time",
               "value": 21.0,
-              "shap": 0.0204
-            },
-            {
-              "feature": "driver_dnf_rate",
-              "value": 0.0781,
-              "shap": 0.0179
+              "shap": 0.0206
             },
             {
               "feature": "team_track_type_form",
               "value": 13.7276,
-              "shap": 0.0163
+              "shap": 0.0164
+            },
+            {
+              "feature": "driver_dnf_rate",
+              "value": 0.0781,
+              "shap": 0.0155
             }
           ]
         }
@@ -3456,13 +3452,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 1.8396,
-      "predicted_qualifying_gap": 1.2844,
-      "predicted_quali_lap_s": 83.4914,
+      "predicted_qualifying_gap_pct": 1.842,
+      "predicted_qualifying_gap": 1.2864,
+      "predicted_quali_lap_s": 83.4934,
       "predicted_finish_position": 11.8672,
       "predicted_quali_to_race_delta": 0.739,
-      "predicted_race_gap_pct": 1.8916,
-      "predicted_race_time_gap": 87.6508,
+      "predicted_race_gap_pct": 1.8506,
+      "predicted_race_time_gap": 85.6851,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -3474,7 +3470,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -3490,7 +3486,7 @@
         "team_reliability": 0.9366,
         "team_track_type_form": 12.1097,
         "team_upgrades_recent": 2.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.5625,
         "grid_vs_expected_position": null,
@@ -3507,7 +3503,7 @@
       "season_strength": 11.8672,
       "explanations": {
         "qualifying": {
-          "predicted_value": 1.84,
+          "predicted_value": 1.842,
           "base_value": 1.773,
           "top_contributions": [
             {
@@ -3518,7 +3514,7 @@
             {
               "feature": "driver_recent_form",
               "value": 13.1026,
-              "shap": 0.0333
+              "shap": 0.0337
             },
             {
               "feature": "longest_straight_m",
@@ -3528,12 +3524,12 @@
             {
               "feature": "team_quali_pace",
               "value": 2.0137,
-              "shap": -0.0239
+              "shap": -0.0238
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0143
+              "shap": -0.0141
             },
             {
               "feature": "is_sprint_weekend",
@@ -3543,7 +3539,7 @@
             {
               "feature": "driver_quali_vs_teammate_form",
               "value": 0.4331,
-              "shap": 0.0135
+              "shap": 0.0137
             },
             {
               "feature": "team_track_type_form",
@@ -3556,9 +3552,9 @@
               "shap": -0.0101
             },
             {
-              "feature": "team_recent_form",
-              "value": 12.33,
-              "shap": 0.0094
+              "feature": "team_upgrades_recent",
+              "value": 2.0,
+              "shap": -0.0091
             }
           ]
         },
@@ -3589,7 +3585,7 @@
             {
               "feature": "team_recent_form",
               "value": 12.33,
-              "shap": 0.1476
+              "shap": 0.1498
             },
             {
               "feature": "expected_stops",
@@ -3675,58 +3671,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 1.892,
-          "base_value": 1.578,
+          "predicted_value": 1.851,
+          "base_value": 1.524,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 13.1026,
-              "shap": 0.1108
+              "shap": 0.1183
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.043
+              "shap": 0.0462
             },
             {
               "feature": "driver_positions_gained_form",
               "value": 1.2438,
-              "shap": 0.0361
+              "shap": 0.0364
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0328
+              "shap": 0.0348
             },
             {
               "feature": "team_quali_pace",
               "value": 2.0137,
-              "shap": 0.0305
+              "shap": 0.0342
             },
             {
               "feature": "team_reliability",
               "value": 0.9366,
-              "shap": -0.0283
-            },
-            {
-              "feature": "pit_lane_loss_time",
-              "value": 21.0,
-              "shap": 0.0198
+              "shap": -0.0276
             },
             {
               "feature": "team_race_pace",
               "value": 6.028,
-              "shap": 0.0175
+              "shap": 0.0217
+            },
+            {
+              "feature": "pit_lane_loss_time",
+              "value": 21.0,
+              "shap": 0.02
+            },
+            {
+              "feature": "dnf_rate",
+              "value": 0.08,
+              "shap": 0.0186
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.017
-            },
-            {
-              "feature": "team_recent_form",
-              "value": 12.33,
-              "shap": -0.0165
+              "shap": 0.0181
             }
           ]
         }
@@ -3741,13 +3737,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 1.8484,
-      "predicted_qualifying_gap": 1.2916,
-      "predicted_quali_lap_s": 83.4986,
+      "predicted_qualifying_gap_pct": 1.8557,
+      "predicted_qualifying_gap": 1.2976,
+      "predicted_quali_lap_s": 83.5046,
       "predicted_finish_position": 12.682,
       "predicted_quali_to_race_delta": 0.7075,
-      "predicted_race_gap_pct": 1.9388,
-      "predicted_race_time_gap": 90.1721,
+      "predicted_race_gap_pct": 1.9142,
+      "predicted_race_time_gap": 89.0824,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -3759,7 +3755,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -3775,7 +3771,7 @@
         "team_reliability": 0.8457,
         "team_track_type_form": 13.7276,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.4329,
         "grid_vs_expected_position": null,
@@ -3792,7 +3788,7 @@
       "season_strength": 12.682,
       "explanations": {
         "qualifying": {
-          "predicted_value": 1.848,
+          "predicted_value": 1.856,
           "base_value": 1.773,
           "top_contributions": [
             {
@@ -3813,12 +3809,12 @@
             {
               "feature": "team_recent_form",
               "value": 14.2757,
-              "shap": 0.0486
+              "shap": 0.0504
             },
             {
               "feature": "driver_recent_form",
               "value": 14.212,
-              "shap": 0.0339
+              "shap": 0.0343
             },
             {
               "feature": "longest_straight_m",
@@ -3833,12 +3829,12 @@
             {
               "feature": "team_track_type_form",
               "value": 13.7276,
-              "shap": 0.0197
+              "shap": 0.0196
             },
             {
               "feature": "driver_quali_vs_teammate_form",
               "value": 0.3872,
-              "shap": 0.0181
+              "shap": 0.0187
             },
             {
               "feature": "is_sprint_weekend",
@@ -3859,7 +3855,7 @@
             {
               "feature": "team_recent_form",
               "value": 14.2757,
-              "shap": 0.8266
+              "shap": 0.8288
             },
             {
               "feature": "team_quali_pace",
@@ -3960,79 +3956,79 @@
           ]
         },
         "race_time": {
-          "predicted_value": 1.939,
-          "base_value": 1.709,
+          "predicted_value": 1.914,
+          "base_value": 1.657,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 14.212,
-              "shap": 0.0689
+              "shap": 0.0783
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.3512,
-              "shap": -0.0456
+              "shap": -0.0413
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": 0.0348
+              "shap": 0.0382
             },
             {
               "feature": "driver_track_form",
               "value": 19.5882,
-              "shap": 0.0311
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": 0.0266
+              "shap": 0.0303
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": 0.0261
+              "shap": 0.0283
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": 0.0283
             },
             {
               "feature": "team_reliability",
               "value": 0.8457,
-              "shap": 0.0235
+              "shap": 0.025
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.0219
-            },
-            {
-              "feature": "pit_lane_loss_time",
-              "value": 21.0,
-              "shap": 0.0202
+              "shap": 0.0237
             },
             {
               "feature": "team_track_type_form",
               "value": 13.7276,
-              "shap": 0.0201
+              "shap": 0.0212
+            },
+            {
+              "feature": "pit_lane_loss_time",
+              "value": 21.0,
+              "shap": 0.0203
             }
           ]
         }
       }
     },
     {
-      "driver": "OCO",
+      "driver": "CAM",
       "team": "Haas F1 Team",
-      "driver_number": 31,
+      "driver_number": 51,
       "grid_position": null,
       "quali_gap_to_pole": null,
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 2.5948,
-      "predicted_qualifying_gap": 1.9052,
-      "predicted_quali_lap_s": 84.1122,
-      "predicted_finish_position": 13.982,
-      "predicted_quali_to_race_delta": 0.6548,
-      "predicted_race_gap_pct": 2.2205,
-      "predicted_race_time_gap": 105.2194,
+      "predicted_qualifying_gap_pct": 3.0088,
+      "predicted_qualifying_gap": 2.2456,
+      "predicted_quali_lap_s": 84.4526,
+      "predicted_finish_position": 14.3514,
+      "predicted_quali_to_race_delta": 0.7516,
+      "predicted_race_gap_pct": 2.4326,
+      "predicted_race_time_gap": 116.7734,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -4044,25 +4040,25 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
         "quali_gap_pct": null,
         "practice_pace": null,
-        "driver_recent_form": 13.594,
-        "driver_track_form": 8.7602,
-        "driver_positions_gained_form": 0.9518,
-        "driver_dnf_rate": 0.0619,
+        "driver_recent_form": 17.8378,
+        "driver_track_form": null,
+        "driver_positions_gained_form": -3.0541,
+        "driver_dnf_rate": 0.0,
         "team_recent_form": 15.2862,
         "team_quali_pace": 2.8051,
         "team_race_pace": 6.5446,
         "team_reliability": 0.8392,
         "team_track_type_form": 15.9066,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 7.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
-        "teammate_race_pace_gap": -0.715,
+        "teammate_race_pace_gap": 2.5032,
         "grid_vs_expected_position": null,
         "expected_stops": 1.4117,
         "is_sprint_weekend": 0.0,
@@ -4073,154 +4069,159 @@
         "safety_car_frequency": 0.3,
         "dnf_rate": 0.08
       },
-      "quali_nolap_rate": 0.0011,
-      "season_strength": 13.982,
+      "quali_nolap_rate": 0.0,
+      "season_strength": 14.3514,
       "explanations": {
         "qualifying": {
-          "predicted_value": 2.595,
+          "predicted_value": 3.009,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": 0.5136
+              "shap": 0.5539
             },
             {
               "feature": "driver_quali_form",
-              "value": 2.6189,
-              "shap": 0.2106
+              "value": 3.961,
+              "shap": 0.4809
+            },
+            {
+              "feature": "driver_quali_rating",
+              "value": 0.0767,
+              "shap": 0.0626
+            },
+            {
+              "feature": "driver_recent_form",
+              "value": 17.8378,
+              "shap": 0.0496
             },
             {
               "feature": "team_recent_form",
               "value": 15.2862,
-              "shap": 0.0478
+              "shap": 0.0461
             },
             {
               "feature": "team_track_type_form",
               "value": 15.9066,
-              "shap": 0.0409
+              "shap": 0.0429
             },
             {
-              "feature": "driver_quali_rating",
-              "value": -0.0541,
-              "shap": 0.0397
+              "feature": "driver_quali_vs_teammate_form",
+              "value": 1.5914,
+              "shap": 0.0276
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": -0.0219
+              "shap": -0.0249
             },
             {
-              "feature": "driver_recent_form",
-              "value": 13.594,
-              "shap": 0.0206
-            },
-            {
-              "feature": "driver_track_form",
-              "value": 8.7602,
-              "shap": -0.0124
+              "feature": "practice_pace",
+              "value": null,
+              "shap": 0.0102
             },
             {
               "feature": "is_sprint_weekend",
               "value": 0.0,
-              "shap": 0.0108
-            },
-            {
-              "feature": "team_race_pace",
-              "value": 6.5446,
-              "shap": 0.0107
+              "shap": 0.0091
             }
           ]
         },
         "finish_position": {
-          "predicted_value": 13.982,
+          "predicted_value": 14.351,
           "base_value": 9.022,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
-              "value": 13.594,
-              "shap": 1.8214
+              "value": 17.8378,
+              "shap": 2.6644
             },
             {
               "feature": "team_recent_form",
               "value": 15.2862,
-              "shap": 1.121
+              "shap": 1.1868
+            },
+            {
+              "feature": "driver_positions_gained_form",
+              "value": -3.0541,
+              "shap": -1.0823
             },
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": 0.8548
+              "shap": 0.8502
             },
             {
               "feature": "team_track_type_form",
               "value": 15.9066,
-              "shap": 0.4841
+              "shap": 0.5198
             },
             {
               "feature": "circuit_sc_share",
               "value": 0.5503,
-              "shap": 0.1791
+              "shap": 0.2181
             },
             {
-              "feature": "driver_positions_gained_form",
-              "value": 0.9518,
-              "shap": 0.1537
+              "feature": "driver_dnf_rate",
+              "value": 0.0,
+              "shap": 0.1671
+            },
+            {
+              "feature": "teammate_race_pace_gap",
+              "value": 2.5032,
+              "shap": 0.1586
+            },
+            {
+              "feature": "driver_track_form",
+              "value": null,
+              "shap": 0.1525
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.1002
-            },
-            {
-              "feature": "team_race_pace",
-              "value": 6.5446,
-              "shap": 0.0767
-            },
-            {
-              "feature": "team_upgrades_recent",
-              "value": 0.0,
-              "shap": 0.0672
-            },
-            {
-              "feature": "driver_track_form",
-              "value": 8.7602,
-              "shap": -0.0653
+              "shap": 0.0931
             }
           ]
         },
         "quali_delta": {
-          "predicted_value": 0.655,
+          "predicted_value": 0.752,
           "base_value": 0.98,
           "top_contributions": [
             {
               "feature": "circuit_sc_share",
               "value": 0.5503,
-              "shap": -0.16
-            },
-            {
-              "feature": "teammate_race_pace_gap",
-              "value": -0.715,
-              "shap": -0.0404
+              "shap": -0.1548
             },
             {
               "feature": "grid_vs_expected_position",
               "value": null,
-              "shap": -0.0287
+              "shap": -0.057
             },
             {
-              "feature": "driver_dnf_rate",
-              "value": 0.0619,
-              "shap": -0.0193
+              "feature": "teammate_race_pace_gap",
+              "value": 2.5032,
+              "shap": 0.0367
+            },
+            {
+              "feature": "driver_positions_gained_form",
+              "value": -3.0541,
+              "shap": 0.0303
             },
             {
               "feature": "grid_x_circuit_grid_order",
               "value": null,
-              "shap": -0.0166
+              "shap": -0.0213
+            },
+            {
+              "feature": "driver_dnf_rate",
+              "value": 0.0,
+              "shap": -0.0193
             },
             {
               "feature": "grid_position",
               "value": null,
-              "shap": -0.0143
+              "shap": -0.017
             },
             {
               "feature": "teammate_quali_gap",
@@ -4228,75 +4229,70 @@
               "shap": 0.0141
             },
             {
+              "feature": "driver_recent_form",
+              "value": 17.8378,
+              "shap": 0.0137
+            },
+            {
               "feature": "practice_pace",
               "value": null,
               "shap": -0.0119
-            },
-            {
-              "feature": "team_quali_pace",
-              "value": 2.8051,
-              "shap": -0.0116
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": -0.0097
             }
           ]
         },
         "race_time": {
-          "predicted_value": 2.22,
-          "base_value": 1.916,
+          "predicted_value": 2.433,
+          "base_value": 2.06,
           "top_contributions": [
+            {
+              "feature": "driver_dnf_rate",
+              "value": 0.0,
+              "shap": 0.1264
+            },
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": 0.1227
+              "shap": 0.1263
+            },
+            {
+              "feature": "driver_recent_form",
+              "value": 17.8378,
+              "shap": 0.1059
+            },
+            {
+              "feature": "teammate_race_pace_gap",
+              "value": 2.5032,
+              "shap": 0.0682
             },
             {
               "feature": "driver_positions_gained_form",
-              "value": 0.9518,
-              "shap": 0.0421
+              "value": -3.0541,
+              "shap": -0.0618
+            },
+            {
+              "feature": "air_temp_forecast",
+              "value": 25.0,
+              "shap": -0.0284
+            },
+            {
+              "feature": "safety_car_frequency",
+              "value": 0.3,
+              "shap": -0.0278
             },
             {
               "feature": "team_reliability",
               "value": 0.8392,
-              "shap": 0.0248
-            },
-            {
-              "feature": "driver_recent_form",
-              "value": 13.594,
-              "shap": 0.0239
-            },
-            {
-              "feature": "driver_track_form",
-              "value": 8.7602,
-              "shap": -0.0223
-            },
-            {
-              "feature": "dnf_rate",
-              "value": 0.08,
-              "shap": 0.0216
-            },
-            {
-              "feature": "team_upgrades_recent",
-              "value": 0.0,
-              "shap": 0.0203
-            },
-            {
-              "feature": "longest_straight_m",
-              "value": 1100.0,
-              "shap": 0.0201
-            },
-            {
-              "feature": "pit_lane_loss_time",
-              "value": 21.0,
-              "shap": 0.0192
+              "shap": 0.0261
             },
             {
               "feature": "rain_race_frequency",
               "value": 0.0,
-              "shap": 0.019
+              "shap": 0.0211
+            },
+            {
+              "feature": "pit_lane_loss_time",
+              "value": 21.0,
+              "shap": 0.0182
             }
           ]
         }
@@ -4311,13 +4307,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 2.3855,
-      "predicted_qualifying_gap": 1.7332,
-      "predicted_quali_lap_s": 83.9402,
-      "predicted_finish_position": 14.701,
-      "predicted_quali_to_race_delta": 0.7482,
-      "predicted_race_gap_pct": 2.3148,
-      "predicted_race_time_gap": 110.2566,
+      "predicted_qualifying_gap_pct": 2.4746,
+      "predicted_qualifying_gap": 1.8064,
+      "predicted_quali_lap_s": 84.0134,
+      "predicted_finish_position": 14.5519,
+      "predicted_quali_to_race_delta": 0.6749,
+      "predicted_race_gap_pct": 2.2297,
+      "predicted_race_time_gap": 105.9352,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -4329,7 +4325,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -4345,9 +4341,9 @@
         "team_reliability": 0.8392,
         "team_track_type_form": 15.9066,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 7.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
-        "teammate_race_pace_gap": 0.715,
+        "teammate_race_pace_gap": -2.5032,
         "grid_vs_expected_position": null,
         "expected_stops": 1.4117,
         "is_sprint_weekend": 0.0,
@@ -4359,138 +4355,138 @@
         "dnf_rate": 0.08
       },
       "quali_nolap_rate": 0.0004,
-      "season_strength": 14.701,
+      "season_strength": 14.5519,
       "explanations": {
         "qualifying": {
-          "predicted_value": 2.386,
+          "predicted_value": 2.475,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": 0.5022
+              "shap": 0.5114
             },
             {
               "feature": "driver_quali_form",
               "value": 2.3394,
-              "shap": 0.1549
-            },
-            {
-              "feature": "driver_quali_vs_teammate_form",
-              "value": -0.7828,
-              "shap": -0.0503
-            },
-            {
-              "feature": "team_track_type_form",
-              "value": 15.9066,
-              "shap": 0.0419
+              "shap": 0.2119
             },
             {
               "feature": "driver_quali_rating",
               "value": -0.2808,
-              "shap": -0.0397
+              "shap": -0.0626
             },
             {
               "feature": "team_recent_form",
               "value": 15.2862,
-              "shap": 0.0391
+              "shap": 0.0468
+            },
+            {
+              "feature": "team_track_type_form",
+              "value": 15.9066,
+              "shap": 0.0432
+            },
+            {
+              "feature": "driver_quali_vs_teammate_form",
+              "value": -0.7828,
+              "shap": -0.0405
             },
             {
               "feature": "driver_recent_form",
               "value": 15.3006,
-              "shap": 0.0286
-            },
-            {
-              "feature": "teammate_race_pace_gap",
-              "value": 0.715,
-              "shap": -0.0205
+              "shap": 0.0349
             },
             {
               "feature": "longest_straight_m",
               "value": 1100.0,
-              "shap": -0.0198
+              "shap": -0.0202
             },
             {
               "feature": "is_sprint_weekend",
               "value": 0.0,
-              "shap": 0.0112
+              "shap": 0.0111
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": -0.0095
             }
           ]
         },
         "finish_position": {
-          "predicted_value": 14.701,
+          "predicted_value": 14.552,
           "base_value": 9.022,
           "top_contributions": [
             {
               "feature": "driver_recent_form",
               "value": 15.3006,
-              "shap": 3.051
+              "shap": 3.0662
             },
             {
               "feature": "team_recent_form",
               "value": 15.2862,
-              "shap": 1.1795
+              "shap": 1.2076
             },
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": 0.8332
+              "shap": 0.8465
             },
             {
               "feature": "team_track_type_form",
               "value": 15.9066,
-              "shap": 0.5296
+              "shap": 0.5258
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -2.6398,
-              "shap": -0.489
+              "shap": -0.4927
             },
             {
               "feature": "circuit_sc_share",
               "value": 0.5503,
-              "shap": 0.2092
+              "shap": 0.2003
             },
             {
               "feature": "driver_dnf_rate",
               "value": 0.2804,
-              "shap": -0.2031
+              "shap": -0.1925
             },
             {
               "feature": "teammate_race_pace_gap",
-              "value": 0.715,
-              "shap": 0.1042
+              "value": -2.5032,
+              "shap": -0.1024
             },
             {
               "feature": "team_race_pace",
               "value": 6.5446,
-              "shap": 0.092
+              "shap": 0.1008
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0864
+              "shap": 0.0927
             }
           ]
         },
         "quali_delta": {
-          "predicted_value": 0.748,
+          "predicted_value": 0.675,
           "base_value": 0.98,
           "top_contributions": [
             {
               "feature": "circuit_sc_share",
               "value": 0.5503,
-              "shap": -0.1778
+              "shap": -0.1706
             },
             {
               "feature": "grid_vs_expected_position",
               "value": null,
-              "shap": -0.0576
+              "shap": -0.0586
             },
             {
               "feature": "teammate_race_pace_gap",
-              "value": 0.715,
-              "shap": 0.0367
+              "value": -2.5032,
+              "shap": -0.0394
             },
             {
               "feature": "driver_dnf_rate",
@@ -4515,73 +4511,73 @@
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": -0.0113
+              "shap": -0.0116
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": -0.0097
             },
             {
               "feature": "practice_pace",
               "value": null,
               "shap": -0.0097
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": -0.0092
             }
           ]
         },
         "race_time": {
-          "predicted_value": 2.315,
-          "base_value": 2.138,
+          "predicted_value": 2.23,
+          "base_value": 2.071,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 2.8051,
-              "shap": 0.1368
+              "shap": 0.1378
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -2.6398,
-              "shap": -0.0638
+              "shap": -0.0611
+            },
+            {
+              "feature": "teammate_race_pace_gap",
+              "value": -2.5032,
+              "shap": -0.0373
             },
             {
               "feature": "team_reliability",
               "value": 0.8392,
-              "shap": 0.0317
-            },
-            {
-              "feature": "rain_race_frequency",
-              "value": 0.0,
-              "shap": 0.0233
-            },
-            {
-              "feature": "air_temp_forecast",
-              "value": 26.0,
-              "shap": -0.0217
+              "shap": 0.0346
             },
             {
               "feature": "driver_recent_form",
               "value": 15.3006,
-              "shap": 0.0192
+              "shap": 0.0312
+            },
+            {
+              "feature": "rain_race_frequency",
+              "value": 0.0,
+              "shap": 0.0236
+            },
+            {
+              "feature": "air_temp_forecast",
+              "value": 25.0,
+              "shap": -0.0213
             },
             {
               "feature": "pit_lane_loss_time",
               "value": 21.0,
-              "shap": 0.0191
+              "shap": 0.0193
             },
             {
-              "feature": "teammate_race_pace_gap",
-              "value": 0.715,
-              "shap": 0.0184
-            },
-            {
-              "feature": "driver_track_form",
-              "value": 12.0,
-              "shap": 0.0122
+              "feature": "longest_straight_m",
+              "value": 1100.0,
+              "shap": 0.012
             },
             {
               "feature": "driver_dnf_rate",
               "value": 0.2804,
-              "shap": 0.0096
+              "shap": 0.0118
             }
           ]
         }
@@ -4596,13 +4592,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 3.1661,
-      "predicted_qualifying_gap": 2.3749,
-      "predicted_quali_lap_s": 84.5819,
+      "predicted_qualifying_gap_pct": 3.1821,
+      "predicted_qualifying_gap": 2.388,
+      "predicted_quali_lap_s": 84.595,
       "predicted_finish_position": 15.191,
       "predicted_quali_to_race_delta": 0.6699,
-      "predicted_race_gap_pct": 2.4615,
-      "predicted_race_time_gap": 118.0927,
+      "predicted_race_gap_pct": 2.4413,
+      "predicted_race_time_gap": 117.2381,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -4614,7 +4610,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -4630,7 +4626,7 @@
         "team_reliability": 0.83,
         "team_track_type_form": 16.1353,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 0.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -0.0515,
         "grid_vs_expected_position": null,
@@ -4647,13 +4643,13 @@
       "season_strength": 15.191,
       "explanations": {
         "qualifying": {
-          "predicted_value": 3.166,
+          "predicted_value": 3.182,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 3.3122,
-              "shap": 0.9433
+              "shap": 0.9438
             },
             {
               "feature": "driver_quali_form",
@@ -4663,17 +4659,17 @@
             {
               "feature": "team_track_type_form",
               "value": 16.1353,
-              "shap": 0.0648
+              "shap": 0.0691
             },
             {
               "feature": "team_recent_form",
               "value": 15.9796,
-              "shap": 0.0556
+              "shap": 0.0567
             },
             {
               "feature": "driver_recent_form",
               "value": 15.4269,
-              "shap": 0.0467
+              "shap": 0.0469
             },
             {
               "feature": "driver_quali_rating",
@@ -4714,7 +4710,7 @@
             {
               "feature": "team_recent_form",
               "value": 15.9796,
-              "shap": 1.1924
+              "shap": 1.1946
             },
             {
               "feature": "team_quali_pace",
@@ -4815,58 +4811,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 2.462,
-          "base_value": 2.094,
+          "predicted_value": 2.441,
+          "base_value": 2.07,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 3.3122,
-              "shap": 0.1561
+              "shap": 0.1545
             },
             {
               "feature": "team_recent_form",
               "value": 15.9796,
-              "shap": 0.15
+              "shap": 0.1477
             },
             {
               "feature": "team_track_type_form",
               "value": 16.1353,
-              "shap": 0.0892
+              "shap": 0.0888
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.3898,
-              "shap": -0.049
+              "shap": -0.0478
             },
             {
               "feature": "air_temp_forecast",
-              "value": 26.0,
-              "shap": -0.0289
+              "value": 25.0,
+              "shap": -0.0305
             },
             {
               "feature": "driver_track_form",
               "value": 8.9111,
-              "shap": -0.0281
-            },
-            {
-              "feature": "team_reliability",
-              "value": 0.83,
-              "shap": 0.0278
+              "shap": -0.0283
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.027
+              "shap": 0.0266
             },
             {
               "feature": "driver_recent_form",
               "value": 15.4269,
-              "shap": 0.0219
+              "shap": 0.0261
+            },
+            {
+              "feature": "team_reliability",
+              "value": 0.83,
+              "shap": 0.0252
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0213
+              "shap": -0.0195
             }
           ]
         }
@@ -4881,13 +4877,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 3.2083,
-      "predicted_qualifying_gap": 2.4096,
-      "predicted_quali_lap_s": 84.6166,
+      "predicted_qualifying_gap_pct": 3.2243,
+      "predicted_qualifying_gap": 2.4227,
+      "predicted_quali_lap_s": 84.6297,
       "predicted_finish_position": 15.602,
       "predicted_quali_to_race_delta": 0.7887,
-      "predicted_race_gap_pct": 2.6469,
-      "predicted_race_time_gap": 127.9961,
+      "predicted_race_gap_pct": 2.6233,
+      "predicted_race_time_gap": 126.9598,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -4899,7 +4895,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -4915,7 +4911,7 @@
         "team_reliability": 0.83,
         "team_track_type_form": 16.1353,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 0.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 0.0515,
         "grid_vs_expected_position": null,
@@ -4932,33 +4928,33 @@
       "season_strength": 15.602,
       "explanations": {
         "qualifying": {
-          "predicted_value": 3.208,
+          "predicted_value": 3.224,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 3.3122,
-              "shap": 0.9388
+              "shap": 0.9393
             },
             {
               "feature": "driver_quali_form",
               "value": 3.0955,
-              "shap": 0.3287
+              "shap": 0.3286
             },
             {
               "feature": "team_track_type_form",
               "value": 16.1353,
-              "shap": 0.0598
+              "shap": 0.0641
             },
             {
               "feature": "driver_recent_form",
               "value": 16.4215,
-              "shap": 0.0561
+              "shap": 0.0562
             },
             {
               "feature": "team_recent_form",
               "value": 15.9796,
-              "shap": 0.0545
+              "shap": 0.0556
             },
             {
               "feature": "driver_quali_rating",
@@ -4999,7 +4995,7 @@
             {
               "feature": "team_recent_form",
               "value": 15.9796,
-              "shap": 1.2342
+              "shap": 1.2364
             },
             {
               "feature": "team_quali_pace",
@@ -5100,58 +5096,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 2.647,
-          "base_value": 2.103,
+          "predicted_value": 2.623,
+          "base_value": 2.08,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 3.3122,
-              "shap": 0.1737
+              "shap": 0.1722
             },
             {
               "feature": "team_recent_form",
               "value": 15.9796,
-              "shap": 0.1726
+              "shap": 0.1703
             },
             {
               "feature": "driver_recent_form",
               "value": 16.4215,
-              "shap": 0.0985
+              "shap": 0.1014
             },
             {
               "feature": "team_track_type_form",
               "value": 16.1353,
-              "shap": 0.0894
+              "shap": 0.089
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.8026,
-              "shap": -0.0433
+              "shap": -0.0436
+            },
+            {
+              "feature": "air_temp_forecast",
+              "value": 25.0,
+              "shap": -0.0311
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0311
-            },
-            {
-              "feature": "air_temp_forecast",
-              "value": 26.0,
-              "shap": -0.0298
+              "shap": -0.0292
             },
             {
               "feature": "team_reliability",
               "value": 0.83,
-              "shap": 0.0264
+              "shap": 0.0246
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": 0.0515,
-              "shap": -0.0242
+              "shap": -0.024
             },
             {
               "feature": "team_upgrades_recent",
               "value": 0.0,
-              "shap": 0.0223
+              "shap": 0.0219
             }
           ]
         }
@@ -5166,13 +5162,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 3.6012,
-      "predicted_qualifying_gap": 2.7326,
-      "predicted_quali_lap_s": 84.9396,
+      "predicted_qualifying_gap_pct": 3.6076,
+      "predicted_qualifying_gap": 2.7378,
+      "predicted_quali_lap_s": 84.9448,
       "predicted_finish_position": 15.7759,
       "predicted_quali_to_race_delta": 1.105,
-      "predicted_race_gap_pct": 2.9737,
-      "predicted_race_time_gap": 145.4526,
+      "predicted_race_gap_pct": 3.0079,
+      "predicted_race_time_gap": 147.5038,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -5184,7 +5180,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -5200,7 +5196,7 @@
         "team_reliability": 0.3865,
         "team_track_type_form": 18.0807,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 7.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 1.0812,
         "grid_vs_expected_position": null,
@@ -5217,7 +5213,7 @@
       "season_strength": 15.7759,
       "explanations": {
         "qualifying": {
-          "predicted_value": 3.601,
+          "predicted_value": 3.608,
           "base_value": 1.773,
           "top_contributions": [
             {
@@ -5228,7 +5224,7 @@
             {
               "feature": "driver_quali_form",
               "value": 3.9843,
-              "shap": 0.5434
+              "shap": 0.5433
             },
             {
               "feature": "driver_quali_rating",
@@ -5238,22 +5234,22 @@
             {
               "feature": "team_track_type_form",
               "value": 18.0807,
-              "shap": 0.0736
+              "shap": 0.0738
             },
             {
               "feature": "team_recent_form",
               "value": 18.4639,
-              "shap": 0.0623
+              "shap": 0.0645
             },
             {
               "feature": "driver_recent_form",
               "value": 19.1608,
-              "shap": 0.0539
+              "shap": 0.055
             },
             {
               "feature": "driver_quali_vs_teammate_form",
               "value": 0.8856,
-              "shap": 0.0303
+              "shap": 0.0308
             },
             {
               "feature": "longest_straight_m",
@@ -5268,7 +5264,7 @@
             {
               "feature": "team_race_pace",
               "value": 8.6816,
-              "shap": 0.0129
+              "shap": 0.013
             }
           ]
         },
@@ -5284,7 +5280,7 @@
             {
               "feature": "team_recent_form",
               "value": 18.4639,
-              "shap": 1.5439
+              "shap": 1.5461
             },
             {
               "feature": "team_quali_pace",
@@ -5324,7 +5320,7 @@
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0843
+              "shap": 0.0908
             }
           ]
         },
@@ -5385,58 +5381,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 2.974,
-          "base_value": 2.078,
+          "predicted_value": 3.008,
+          "base_value": 2.059,
           "top_contributions": [
             {
               "feature": "team_recent_form",
               "value": 18.4639,
-              "shap": 0.2443
-            },
-            {
-              "feature": "driver_recent_form",
-              "value": 19.1608,
-              "shap": 0.1848
+              "shap": 0.2587
             },
             {
               "feature": "team_quali_pace",
               "value": 3.4587,
-              "shap": 0.1844
+              "shap": 0.1935
+            },
+            {
+              "feature": "driver_recent_form",
+              "value": 19.1608,
+              "shap": 0.1854
             },
             {
               "feature": "team_track_type_form",
               "value": 18.0807,
-              "shap": 0.1835
+              "shap": 0.1854
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": 1.0812,
-              "shap": 0.1794
+              "shap": 0.1753
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": -0.0771
+              "shap": -0.0749
             },
             {
               "feature": "team_race_pace",
               "value": 8.6816,
-              "shap": 0.0645
+              "shap": 0.0641
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.3214,
-              "shap": -0.0402
+              "shap": -0.0388
             },
             {
               "feature": "safety_car_frequency",
               "value": 0.3,
-              "shap": -0.0268
+              "shap": -0.0265
             },
             {
               "feature": "team_reliability",
               "value": 0.3865,
-              "shap": -0.0261
+              "shap": -0.0227
             }
           ]
         }
@@ -5451,13 +5447,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 4.1059,
-      "predicted_qualifying_gap": 3.1475,
-      "predicted_quali_lap_s": 85.3545,
+      "predicted_qualifying_gap_pct": 4.1121,
+      "predicted_qualifying_gap": 3.1526,
+      "predicted_quali_lap_s": 85.3596,
       "predicted_finish_position": 15.8821,
       "predicted_quali_to_race_delta": 1.2636,
-      "predicted_race_gap_pct": 2.5601,
-      "predicted_race_time_gap": 123.3596,
+      "predicted_race_gap_pct": 2.5873,
+      "predicted_race_time_gap": 125.0369,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -5469,7 +5465,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -5485,7 +5481,7 @@
         "team_reliability": 0.6353,
         "team_track_type_form": 19.0264,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -4.7334,
         "grid_vs_expected_position": null,
@@ -5502,13 +5498,13 @@
       "season_strength": 15.8821,
       "explanations": {
         "qualifying": {
-          "predicted_value": 4.106,
+          "predicted_value": 4.112,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 4.3431,
-              "shap": 1.5034
+              "shap": 1.5033
             },
             {
               "feature": "driver_quali_form",
@@ -5516,19 +5512,19 @@
               "shap": 0.6373
             },
             {
+              "feature": "team_recent_form",
+              "value": 18.8677,
+              "shap": 0.0678
+            },
+            {
               "feature": "team_track_type_form",
               "value": 19.0264,
               "shap": 0.0674
             },
             {
-              "feature": "team_recent_form",
-              "value": 18.8677,
-              "shap": 0.0665
-            },
-            {
               "feature": "driver_recent_form",
               "value": 17.5606,
-              "shap": 0.061
+              "shap": 0.0611
             },
             {
               "feature": "longest_straight_m",
@@ -5538,17 +5534,17 @@
             {
               "feature": "practice_pace",
               "value": null,
-              "shap": 0.0221
+              "shap": 0.0219
             },
             {
               "feature": "driver_positions_gained_form",
               "value": 2.4236,
-              "shap": 0.0104
+              "shap": 0.0105
             },
             {
               "feature": "team_race_pace",
               "value": 9.2464,
-              "shap": 0.0099
+              "shap": 0.01
             },
             {
               "feature": "teammate_race_pace_gap",
@@ -5569,7 +5565,7 @@
             {
               "feature": "team_recent_form",
               "value": 18.8677,
-              "shap": 1.4618
+              "shap": 1.464
             },
             {
               "feature": "team_quali_pace",
@@ -5670,58 +5666,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 2.56,
-          "base_value": 1.948,
+          "predicted_value": 2.587,
+          "base_value": 1.917,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 4.3431,
-              "shap": 0.2476
+              "shap": 0.2524
             },
             {
               "feature": "driver_recent_form",
               "value": 17.5606,
-              "shap": 0.1506
+              "shap": 0.1522
             },
             {
               "feature": "team_recent_form",
               "value": 18.8677,
-              "shap": 0.1384
+              "shap": 0.1505
             },
             {
               "feature": "team_track_type_form",
               "value": 19.0264,
-              "shap": 0.0878
+              "shap": 0.097
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": -0.0665
+              "shap": -0.0629
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": -4.7334,
-              "shap": -0.054
+              "shap": -0.0508
             },
             {
               "feature": "team_race_pace",
               "value": 9.2464,
-              "shap": 0.0466
+              "shap": 0.046
             },
             {
               "feature": "driver_positions_gained_form",
               "value": 2.4236,
-              "shap": 0.0389
+              "shap": 0.0356
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0296
+              "shap": -0.0275
             },
             {
               "feature": "safety_car_frequency",
               "value": 0.3,
-              "shap": -0.0251
+              "shap": -0.0245
             }
           ]
         }
@@ -5736,13 +5732,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 3.1866,
-      "predicted_qualifying_gap": 2.3917,
-      "predicted_quali_lap_s": 84.5987,
+      "predicted_qualifying_gap_pct": 3.1881,
+      "predicted_qualifying_gap": 2.393,
+      "predicted_quali_lap_s": 84.6,
       "predicted_finish_position": 15.8955,
       "predicted_quali_to_race_delta": 1.0835,
-      "predicted_race_gap_pct": 2.4149,
-      "predicted_race_time_gap": 115.6036,
+      "predicted_race_gap_pct": 2.4587,
+      "predicted_race_time_gap": 118.1675,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -5754,7 +5750,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -5770,7 +5766,7 @@
         "team_reliability": 0.3865,
         "team_track_type_form": 18.0807,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 7.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": -1.0812,
         "grid_vs_expected_position": null,
@@ -5787,7 +5783,7 @@
       "season_strength": 15.8955,
       "explanations": {
         "qualifying": {
-          "predicted_value": 3.187,
+          "predicted_value": 3.188,
           "base_value": 1.773,
           "top_contributions": [
             {
@@ -5808,22 +5804,22 @@
             {
               "feature": "team_recent_form",
               "value": 18.4639,
-              "shap": 0.0574
+              "shap": 0.0585
             },
             {
               "feature": "driver_recent_form",
               "value": 16.6335,
-              "shap": 0.057
-            },
-            {
-              "feature": "team_track_type_form",
-              "value": 18.0807,
-              "shap": 0.0567
+              "shap": 0.0581
             },
             {
               "feature": "driver_quali_vs_teammate_form",
               "value": -0.8856,
-              "shap": -0.0561
+              "shap": -0.0572
+            },
+            {
+              "feature": "team_track_type_form",
+              "value": 18.0807,
+              "shap": 0.0569
             },
             {
               "feature": "longest_straight_m",
@@ -5833,12 +5829,12 @@
             {
               "feature": "team_reliability",
               "value": 0.3865,
-              "shap": 0.0107
+              "shap": 0.0115
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0091
+              "shap": -0.0092
             }
           ]
         },
@@ -5854,7 +5850,7 @@
             {
               "feature": "team_recent_form",
               "value": 18.4639,
-              "shap": 1.5179
+              "shap": 1.5201
             },
             {
               "feature": "team_quali_pace",
@@ -5894,7 +5890,7 @@
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": 0.0902
+              "shap": 0.0967
             }
           ]
         },
@@ -5955,53 +5951,53 @@
           ]
         },
         "race_time": {
-          "predicted_value": 2.415,
-          "base_value": 2.025,
+          "predicted_value": 2.459,
+          "base_value": 2.002,
           "top_contributions": [
             {
               "feature": "team_recent_form",
               "value": 18.4639,
-              "shap": 0.1636
-            },
-            {
-              "feature": "team_track_type_form",
-              "value": 18.0807,
-              "shap": 0.1094
+              "shap": 0.1777
             },
             {
               "feature": "team_quali_pace",
               "value": 3.4587,
-              "shap": 0.1089
+              "shap": 0.1186
+            },
+            {
+              "feature": "team_track_type_form",
+              "value": 18.0807,
+              "shap": 0.1121
             },
             {
               "feature": "driver_recent_form",
               "value": 16.6335,
-              "shap": 0.0673
+              "shap": 0.0702
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": -0.0551
+              "shap": -0.0528
             },
             {
               "feature": "team_race_pace",
               "value": 8.6816,
-              "shap": 0.05
-            },
-            {
-              "feature": "expected_stops",
-              "value": 1.4117,
-              "shap": -0.0284
+              "shap": 0.0494
             },
             {
               "feature": "driver_track_form",
               "value": 8.9011,
-              "shap": -0.0271
+              "shap": -0.0272
+            },
+            {
+              "feature": "expected_stops",
+              "value": 1.4117,
+              "shap": -0.027
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.2131,
-              "shap": -0.025
+              "shap": -0.0237
             },
             {
               "feature": "pit_lane_loss_time",
@@ -6021,13 +6017,13 @@
       "quali_gap_pct": null,
       "practice_pace": null,
       "practice_long_run_pace": null,
-      "predicted_qualifying_gap_pct": 4.1294,
-      "predicted_qualifying_gap": 3.1668,
-      "predicted_quali_lap_s": 85.3738,
+      "predicted_qualifying_gap_pct": 4.1351,
+      "predicted_qualifying_gap": 3.1715,
+      "predicted_quali_lap_s": 85.3785,
       "predicted_finish_position": 16.1803,
       "predicted_quali_to_race_delta": 1.0136,
-      "predicted_race_gap_pct": 3.0775,
-      "predicted_race_time_gap": 150.9972,
+      "predicted_race_gap_pct": 3.1014,
+      "predicted_race_time_gap": 152.4982,
       "feature_row": {
         "is_street_circuit": 0.0,
         "pit_lane_loss_time": 21.0,
@@ -6039,7 +6035,7 @@
         "circuit_sc_share": 0.5503,
         "circuit_dnf_share": 0.1358,
         "circuit_grid_order": 0.7846,
-        "air_temp_forecast": 26.0,
+        "air_temp_forecast": 25.0,
         "rain_mm_forecast": 0.0,
         "wind_kph_forecast": 10.0,
         "grid_position": null,
@@ -6055,7 +6051,7 @@
         "team_reliability": 0.6353,
         "team_track_type_form": 19.0264,
         "team_upgrades_recent": 0.0,
-        "team_performance_upgrades": 3.0,
+        "team_performance_upgrades": null,
         "teammate_quali_gap": null,
         "teammate_race_pace_gap": 4.7334,
         "grid_vs_expected_position": null,
@@ -6072,13 +6068,13 @@
       "season_strength": 16.1803,
       "explanations": {
         "qualifying": {
-          "predicted_value": 4.129,
+          "predicted_value": 4.135,
           "base_value": 1.773,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 4.3431,
-              "shap": 1.4985
+              "shap": 1.4984
             },
             {
               "feature": "driver_quali_form",
@@ -6093,17 +6089,17 @@
             {
               "feature": "team_recent_form",
               "value": 18.8677,
-              "shap": 0.0664
+              "shap": 0.0676
             },
             {
               "feature": "driver_recent_form",
               "value": 19.5623,
-              "shap": 0.0581
+              "shap": 0.0582
             },
             {
               "feature": "practice_pace",
               "value": null,
-              "shap": 0.0232
+              "shap": 0.023
             },
             {
               "feature": "longest_straight_m",
@@ -6113,7 +6109,7 @@
             {
               "feature": "team_race_pace",
               "value": 9.2464,
-              "shap": 0.0101
+              "shap": 0.0102
             },
             {
               "feature": "is_sprint_weekend",
@@ -6139,7 +6135,7 @@
             {
               "feature": "team_recent_form",
               "value": 18.8677,
-              "shap": 1.5124
+              "shap": 1.5147
             },
             {
               "feature": "team_quali_pace",
@@ -6240,58 +6236,58 @@
           ]
         },
         "race_time": {
-          "predicted_value": 3.078,
-          "base_value": 2.041,
+          "predicted_value": 3.101,
+          "base_value": 2.017,
           "top_contributions": [
             {
               "feature": "team_quali_pace",
               "value": 4.3431,
-              "shap": 0.3294
+              "shap": 0.335
             },
             {
               "feature": "team_recent_form",
               "value": 18.8677,
-              "shap": 0.2239
+              "shap": 0.237
             },
             {
               "feature": "team_track_type_form",
               "value": 19.0264,
-              "shap": 0.194
+              "shap": 0.1949
             },
             {
               "feature": "driver_recent_form",
               "value": 19.5623,
-              "shap": 0.1927
+              "shap": 0.1935
             },
             {
               "feature": "teammate_race_pace_gap",
               "value": 4.7334,
-              "shap": 0.1866
+              "shap": 0.1823
             },
             {
               "feature": "dnf_rate",
               "value": 0.08,
-              "shap": -0.0741
+              "shap": -0.0713
             },
             {
               "feature": "team_race_pace",
               "value": 9.2464,
-              "shap": 0.0536
+              "shap": 0.0531
             },
             {
               "feature": "driver_positions_gained_form",
               "value": -0.2823,
-              "shap": -0.0377
+              "shap": -0.0361
             },
             {
               "feature": "expected_stops",
               "value": 1.4117,
-              "shap": -0.0289
+              "shap": -0.0273
             },
             {
               "feature": "safety_car_frequency",
               "value": 0.3,
-              "shap": -0.0258
+              "shap": -0.0254
             }
           ]
         }
@@ -6299,197 +6295,389 @@
     }
   ],
   "whatif_grid": {
-    "PIA": [
-      2.399,
-      3.019,
-      3.875,
-      4.498,
-      5.184,
-      5.585,
-      6.215,
-      6.758,
-      7.185,
-      7.591,
-      8.165,
-      8.477,
-      9.001,
-      8.51,
-      8.708,
-      9.086,
-      8.912,
-      8.962,
-      9.411,
-      9.835,
-      10.335,
-      10.835
-    ],
-    "NOR": [
-      1.943,
-      2.593,
-      3.312,
-      3.562,
-      4.284,
-      4.911,
-      5.514,
-      5.746,
-      5.886,
-      6.691,
-      7.358,
-      6.871,
-      7.343,
-      7.736,
-      7.293,
-      7.36,
-      7.847,
-      8.209,
-      8.581,
-      9.081,
-      9.581,
-      10.081
+    "ANT": [
+      1.385,
+      1.852,
+      2.611,
+      3.238,
+      3.616,
+      3.851,
+      4.323,
+      4.757,
+      5.161,
+      5.244,
+      5.891,
+      6.323,
+      6.191,
+      6.366,
+      6.454,
+      6.764,
+      7.234,
+      7.575,
+      8.024,
+      8.524,
+      9.024,
+      9.524
     ],
     "RUS": [
-      1.784,
-      2.605,
-      3.379,
-      3.771,
-      4.22,
-      4.913,
-      5.54,
-      5.848,
-      5.873,
-      6.669,
-      7.225,
-      7.639,
-      7.191,
-      7.547,
-      7.591,
-      7.257,
-      7.433,
-      7.774,
-      8.146,
-      8.646,
-      9.146,
-      9.646
+      1.779,
+      2.6,
+      3.374,
+      3.763,
+      4.212,
+      4.905,
+      5.527,
+      5.834,
+      5.859,
+      6.655,
+      7.211,
+      7.625,
+      7.177,
+      7.533,
+      7.577,
+      7.243,
+      7.419,
+      7.76,
+      8.133,
+      8.633,
+      9.133,
+      9.633
     ],
-    "ANT": [
-      1.39,
-      1.857,
-      2.616,
-      3.252,
-      3.63,
-      3.865,
-      4.337,
-      4.771,
-      5.175,
-      5.258,
-      5.905,
-      6.337,
-      6.205,
-      6.38,
-      6.468,
-      6.778,
-      7.248,
-      7.589,
-      8.038,
-      8.538,
-      9.038,
-      9.538
+    "PIA": [
+      2.385,
+      3.005,
+      3.861,
+      4.475,
+      5.16,
+      5.562,
+      6.192,
+      6.729,
+      7.156,
+      7.562,
+      8.136,
+      8.448,
+      8.972,
+      8.481,
+      8.679,
+      9.057,
+      8.883,
+      8.933,
+      9.382,
+      9.806,
+      10.306,
+      10.806
     ],
     "VER": [
-      1.525,
-      2.007,
-      2.631,
-      3.113,
-      3.727,
-      4.234,
-      4.417,
-      4.761,
-      5.108,
-      6.13,
-      5.802,
-      6.234,
-      6.738,
-      6.098,
-      6.151,
-      6.537,
-      6.938,
-      7.29,
-      7.74,
-      8.24,
-      8.74,
-      9.24
+      1.52,
+      2.002,
+      2.626,
+      3.105,
+      3.713,
+      4.22,
+      4.403,
+      4.747,
+      5.094,
+      6.116,
+      5.788,
+      6.22,
+      6.724,
+      6.085,
+      6.136,
+      6.522,
+      6.924,
+      7.277,
+      7.726,
+      8.226,
+      8.726,
+      9.226
     ],
-    "HAD": [
-      2.123,
-      2.901,
-      3.833,
-      4.462,
-      4.917,
-      5.653,
-      6.203,
-      6.737,
-      6.947,
-      7.446,
-      7.928,
-      8.285,
-      8.098,
-      8.294,
-      8.382,
-      8.768,
-      8.366,
-      8.718,
-      9.167,
-      9.591,
-      10.091,
-      10.591
-    ],
-    "LEC": [
-      2.018,
-      2.8,
-      3.518,
-      3.852,
-      4.388,
-      5.019,
-      5.674,
-      6.072,
-      6.091,
-      6.902,
-      7.501,
+    "NOR": [
+      1.938,
+      2.588,
+      3.307,
+      3.554,
+      4.276,
+      4.897,
+      5.5,
+      5.732,
+      5.872,
+      6.678,
+      7.344,
+      6.857,
+      7.329,
+      7.722,
       7.279,
-      7.486,
-      7.879,
-      8.11,
-      7.515,
-      8.002,
-      8.364,
-      8.736,
-      9.236,
-      9.736,
-      10.236
+      7.346,
+      7.833,
+      8.194,
+      8.567,
+      9.067,
+      9.567,
+      10.067
     ],
     "HAM": [
-      2.063,
-      2.886,
-      3.638,
-      4.142,
-      4.692,
-      5.316,
-      5.967,
-      6.392,
-      6.417,
-      7.189,
-      7.788,
-      8.244,
-      7.773,
-      8.166,
-      8.405,
-      8.13,
-      8.303,
-      8.655,
-      9.028,
-      9.528,
-      10.028,
-      10.528
+      2.058,
+      2.881,
+      3.634,
+      4.134,
+      4.684,
+      5.308,
+      5.953,
+      6.378,
+      6.403,
+      7.175,
+      7.774,
+      8.23,
+      7.759,
+      8.152,
+      8.391,
+      8.116,
+      8.289,
+      8.641,
+      9.014,
+      9.514,
+      10.014,
+      10.514
+    ],
+    "LEC": [
+      2.014,
+      2.795,
+      3.513,
+      3.844,
+      4.38,
+      5.011,
+      5.66,
+      6.058,
+      6.077,
+      6.888,
+      7.487,
+      7.266,
+      7.472,
+      7.865,
+      8.096,
+      7.501,
+      7.988,
+      8.35,
+      8.722,
+      9.222,
+      9.722,
+      10.222
+    ],
+    "HAD": [
+      2.119,
+      2.896,
+      3.829,
+      4.454,
+      4.909,
+      5.645,
+      6.195,
+      6.723,
+      6.933,
+      7.432,
+      7.914,
+      8.271,
+      8.084,
+      8.28,
+      8.368,
+      8.754,
+      8.352,
+      8.704,
+      9.153,
+      9.577,
+      10.077,
+      10.577
+    ],
+    "LAW": [
+      2.994,
+      3.77,
+      4.474,
+      5.554,
+      6.272,
+      6.812,
+      7.279,
+      8.079,
+      8.622,
+      9.32,
+      9.404,
+      9.818,
+      10.239,
+      10.902,
+      10.335,
+      10.877,
+      11.422,
+      11.185,
+      11.387,
+      11.887,
+      12.31,
+      12.81
+    ],
+    "BOR": [
+      3.693,
+      4.438,
+      5.173,
+      6.538,
+      7.178,
+      7.786,
+      8.52,
+      9.174,
+      10.012,
+      10.604,
+      11.247,
+      11.604,
+      12.333,
+      12.926,
+      13.209,
+      13.42,
+      13.895,
+      14.251,
+      14.681,
+      14.206,
+      14.706,
+      15.206
+    ],
+    "BEA": [
+      4.689,
+      5.438,
+      6.152,
+      8.007,
+      8.639,
+      9.204,
+      9.761,
+      10.509,
+      11.175,
+      11.734,
+      12.753,
+      13.246,
+      13.698,
+      14.012,
+      14.492,
+      14.962,
+      15.252,
+      15.124,
+      15.455,
+      15.902,
+      16.402,
+      16.061
+    ],
+    "HUL": [
+      3.679,
+      4.432,
+      5.161,
+      6.471,
+      7.075,
+      7.548,
+      8.335,
+      9.179,
+      9.654,
+      10.146,
+      10.994,
+      11.495,
+      12.093,
+      12.447,
+      12.581,
+      13.108,
+      13.724,
+      13.25,
+      13.531,
+      14.031,
+      14.531,
+      14.058
+    ],
+    "COL": [
+      4.053,
+      4.801,
+      5.515,
+      7.017,
+      7.681,
+      8.246,
+      8.936,
+      9.675,
+      10.186,
+      11.035,
+      11.67,
+      12.164,
+      12.538,
+      13.26,
+      13.701,
+      14.082,
+      14.29,
+      14.553,
+      14.948,
+      15.43,
+      14.954,
+      15.454
+    ],
+    "GAS": [
+      4.07,
+      4.817,
+      5.532,
+      6.916,
+      7.58,
+      8.188,
+      8.711,
+      9.384,
+      10.3,
+      10.81,
+      11.367,
+      11.663,
+      12.165,
+      12.85,
+      12.937,
+      13.045,
+      13.555,
+      13.821,
+      14.251,
+      13.776,
+      14.276,
+      14.776
+    ],
+    "SAI": [
+      4.856,
+      5.6,
+      6.314,
+      8.289,
+      8.917,
+      9.482,
+      10.038,
+      10.786,
+      11.452,
+      12.066,
+      13.031,
+      13.499,
+      13.957,
+      14.312,
+      14.779,
+      15.302,
+      15.772,
+      15.699,
+      16.085,
+      16.459,
+      16.959,
+      16.618
+    ],
+    "CAM": [
+      4.488,
+      5.244,
+      5.958,
+      7.767,
+      8.451,
+      9.016,
+      9.572,
+      10.289,
+      10.943,
+      11.691,
+      12.594,
+      13.001,
+      13.494,
+      14.188,
+      14.575,
+      14.954,
+      15.32,
+      15.606,
+      15.942,
+      16.253,
+      16.237,
+      16.628
     ],
     "ALB": [
       4.793,
@@ -6508,108 +6696,60 @@
       14.636,
       14.914,
       15.499,
-      15.959,
-      16.334,
-      16.288,
-      16.718,
-      17.103,
-      17.603
+      15.953,
+      16.328,
+      16.282,
+      16.712,
+      17.097,
+      17.597
     ],
-    "SAI": [
-      4.856,
-      5.6,
-      6.314,
-      8.289,
-      8.917,
-      9.482,
-      10.038,
-      10.786,
-      11.452,
-      12.066,
-      13.031,
-      13.499,
-      13.957,
-      14.312,
-      14.779,
-      15.308,
-      15.778,
-      15.705,
-      16.091,
-      16.465,
-      16.965,
-      16.624
-    ],
-    "LIN": [
-      3.677,
-      4.425,
-      5.16,
-      6.516,
-      7.155,
-      7.752,
-      8.496,
-      9.15,
-      9.912,
-      10.557,
-      11.2,
-      11.541,
-      12.284,
-      12.936,
-      13.305,
-      13.442,
-      13.905,
-      14.169,
-      14.618,
+    "PER": [
+      4.626,
+      5.363,
+      6.077,
+      8.351,
+      9.001,
+      9.566,
+      10.08,
+      10.825,
+      11.479,
+      12.259,
+      13.13,
+      13.559,
       14.156,
-      14.624,
-      15.124
+      14.718,
+      15.052,
+      15.368,
+      15.921,
+      16.292,
+      16.714,
+      16.933,
+      17.112,
+      17.507
     ],
-    "LAW": [
-      2.994,
-      3.77,
-      4.474,
-      5.554,
-      6.272,
-      6.812,
-      7.279,
-      8.079,
-      8.628,
-      9.326,
-      9.409,
-      9.824,
-      10.245,
-      10.908,
-      10.341,
-      10.883,
-      11.428,
-      11.191,
-      11.393,
-      11.893,
-      12.316,
-      12.816
-    ],
-    "STR": [
-      4.688,
-      5.452,
-      6.166,
-      8.388,
-      9.027,
-      9.592,
-      10.107,
-      10.851,
-      11.505,
-      12.254,
-      13.113,
-      13.706,
-      14.225,
-      14.603,
-      15.184,
-      15.655,
-      16.078,
-      16.366,
-      16.863,
-      17.261,
-      17.573,
-      17.694
+    "BOT": [
+      4.852,
+      5.592,
+      6.306,
+      8.561,
+      9.247,
+      9.812,
+      10.327,
+      11.071,
+      11.725,
+      12.474,
+      13.333,
+      13.914,
+      14.473,
+      14.906,
+      15.398,
+      15.932,
+      16.319,
+      16.57,
+      17.053,
+      17.44,
+      17.893,
+      18.112
     ],
     "ALO": [
       4.808,
@@ -6635,197 +6775,53 @@
       17.119,
       17.58
     ],
-    "OCO": [
-      4.41,
-      5.154,
-      5.869,
-      7.588,
-      8.211,
-      8.808,
-      9.42,
-      10.001,
-      10.814,
-      11.617,
-      12.243,
-      12.631,
-      13.26,
-      13.711,
-      14.159,
-      14.471,
-      14.718,
-      15.034,
-      15.484,
-      15.245,
-      15.61,
-      16.11
+    "STR": [
+      4.688,
+      5.452,
+      6.166,
+      8.388,
+      9.027,
+      9.592,
+      10.107,
+      10.851,
+      11.505,
+      12.254,
+      13.113,
+      13.706,
+      14.225,
+      14.603,
+      15.184,
+      15.655,
+      16.078,
+      16.366,
+      16.863,
+      17.261,
+      17.573,
+      17.694
     ],
-    "BEA": [
-      4.685,
-      5.434,
-      6.149,
-      8.06,
-      8.692,
-      9.257,
-      9.814,
-      10.562,
-      11.227,
-      11.787,
-      12.806,
-      13.292,
-      13.744,
-      14.059,
-      14.545,
-      15.015,
-      15.305,
-      15.166,
-      15.496,
-      15.943,
-      16.443,
-      16.102
-    ],
-    "HUL": [
-      3.679,
-      4.432,
-      5.161,
-      6.471,
-      7.075,
-      7.548,
-      8.335,
-      9.179,
-      9.654,
-      10.146,
-      10.994,
-      11.5,
-      12.099,
-      12.453,
-      12.587,
-      13.114,
-      13.73,
-      13.256,
-      13.537,
-      14.037,
-      14.537,
-      14.064
-    ],
-    "BOR": [
-      3.693,
-      4.438,
-      5.173,
-      6.538,
-      7.178,
-      7.786,
-      8.52,
-      9.174,
-      10.012,
-      10.604,
-      11.247,
-      11.604,
-      12.333,
-      12.932,
-      13.215,
-      13.426,
-      13.901,
-      14.257,
-      14.687,
-      14.212,
-      14.712,
-      15.212
-    ],
-    "GAS": [
-      4.04,
-      4.787,
-      5.502,
-      6.894,
-      7.559,
-      8.166,
-      8.69,
-      9.363,
-      10.278,
-      10.789,
-      11.346,
-      11.642,
-      12.144,
-      12.834,
-      12.935,
-      13.043,
-      13.553,
-      13.819,
-      14.249,
-      13.774,
-      14.274,
-      14.774
-    ],
-    "COL": [
-      4.053,
-      4.801,
-      5.515,
-      7.017,
-      7.681,
-      8.246,
-      8.936,
-      9.675,
-      10.186,
-      11.035,
-      11.67,
-      12.164,
-      12.538,
-      13.26,
-      13.707,
-      14.088,
-      14.296,
-      14.559,
-      14.954,
-      15.436,
-      14.96,
-      15.46
-    ],
-    "PER": [
-      4.626,
-      5.363,
-      6.077,
-      8.351,
-      9.001,
-      9.566,
-      10.08,
-      10.825,
-      11.479,
-      12.259,
-      13.13,
-      13.559,
-      14.156,
-      14.718,
-      15.052,
-      15.368,
-      15.921,
-      16.297,
-      16.72,
-      16.939,
-      17.118,
-      17.513
-    ],
-    "BOT": [
-      4.852,
-      5.592,
-      6.306,
-      8.561,
-      9.247,
-      9.812,
-      10.327,
-      11.071,
-      11.725,
-      12.474,
-      13.333,
-      13.914,
-      14.473,
-      14.906,
-      15.398,
-      15.932,
-      16.319,
-      16.57,
-      17.053,
-      17.446,
-      17.899,
-      18.118
+    "LIN": [
+      3.677,
+      4.425,
+      5.16,
+      6.516,
+      7.155,
+      7.752,
+      8.496,
+      9.15,
+      9.912,
+      10.557,
+      11.2,
+      11.541,
+      12.284,
+      12.93,
+      13.299,
+      13.436,
+      13.899,
+      14.163,
+      14.612,
+      14.15,
+      14.618,
+      15.118
     ]
   }
 }
