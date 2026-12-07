@@ -9,88 +9,88 @@
       "given_name": "Andrea Kimi",
       "family_name": "Antonelli",
       "team": "Mercedes",
-      "points": 427.0,
+      "points": 442.0,
       "wins": 10,
       "position": 1,
       "title_chance": 1.0,
-      "expected_points": 427.0
+      "expected_points": 442.0
     },
     {
       "code": "VER",
       "given_name": "Max",
       "family_name": "Verstappen",
       "team": "Red Bull",
-      "points": 316.0,
-      "wins": 4,
+      "points": 341.0,
+      "wins": 5,
       "position": 2,
       "title_chance": 0.0,
-      "expected_points": 316.0
+      "expected_points": 341.0
     },
     {
       "code": "RUS",
       "given_name": "George",
       "family_name": "Russell",
       "team": "Mercedes",
-      "points": 282.0,
+      "points": 294.0,
       "wins": 3,
       "position": 3,
       "title_chance": 0.0,
-      "expected_points": 282.0
-    },
-    {
-      "code": "HAM",
-      "given_name": "Lewis",
-      "family_name": "Hamilton",
-      "team": "Ferrari",
-      "points": 275.0,
-      "wins": 1,
-      "position": 4,
-      "title_chance": 0.0,
-      "expected_points": 275.0
+      "expected_points": 294.0
     },
     {
       "code": "NOR",
       "given_name": "Lando",
       "family_name": "Norris",
       "team": "McLaren",
-      "points": 274.0,
+      "points": 284.0,
       "wins": 3,
+      "position": 4,
+      "title_chance": 0.0,
+      "expected_points": 284.0
+    },
+    {
+      "code": "HAM",
+      "given_name": "Lewis",
+      "family_name": "Hamilton",
+      "team": "Ferrari",
+      "points": 283.0,
+      "wins": 1,
       "position": 5,
       "title_chance": 0.0,
-      "expected_points": 274.0
+      "expected_points": 283.0
     },
     {
       "code": "LEC",
       "given_name": "Charles",
       "family_name": "Leclerc",
       "team": "Ferrari",
-      "points": 256.0,
+      "points": 262.0,
       "wins": 1,
       "position": 6,
       "title_chance": 0.0,
-      "expected_points": 256.0
+      "expected_points": 262.0
     },
     {
       "code": "PIA",
       "given_name": "Oscar",
       "family_name": "Piastri",
       "team": "McLaren",
-      "points": 182.0,
+      "points": 200.0,
       "wins": 0,
       "position": 7,
       "title_chance": 0.0,
-      "expected_points": 182.0
+      "expected_points": 200.0
     },
     {
       "code": "HAD",
       "given_name": "Isack",
       "family_name": "Hadjar",
       "team": "Red Bull",
-      "points": 126.0,
+      "points": 130.0,
       "wins": 0,
       "position": 8,
       "title_chance": 0.0,
-      "expected_points": 126.0
+      "expected_points": 130.0
     },
     {
       "code": "LAW",
@@ -108,11 +108,11 @@
       "given_name": "Pierre",
       "family_name": "Gasly",
       "team": "Alpine F1 Team",
-      "points": 52.0,
+      "points": 54.0,
       "wins": 0,
       "position": 10,
       "title_chance": 0.0,
-      "expected_points": 52.0
+      "expected_points": 54.0
     },
     {
       "code": "LIN",
@@ -141,11 +141,11 @@
       "given_name": "Oliver",
       "family_name": "Bearman",
       "team": "Haas F1 Team",
-      "points": 23.0,
+      "points": 24.0,
       "wins": 0,
       "position": 13,
       "title_chance": 0.0,
-      "expected_points": 23.0
+      "expected_points": 24.0
     },
     {
       "code": "BOR",
@@ -283,28 +283,28 @@
   "constructors": [
     {
       "name": "Mercedes",
-      "points": 709.0,
+      "points": 736.0,
       "wins": 13,
       "position": 1,
       "title_chance": 1.0
     },
     {
       "name": "Ferrari",
-      "points": 531.0,
+      "points": 545.0,
       "wins": 2,
       "position": 2,
       "title_chance": 0.0
     },
     {
       "name": "Red Bull",
-      "points": 456.0,
-      "wins": 4,
+      "points": 485.0,
+      "wins": 5,
       "position": 3,
       "title_chance": 0.0
     },
     {
       "name": "McLaren",
-      "points": 456.0,
+      "points": 484.0,
       "wins": 3,
       "position": 4,
       "title_chance": 0.0
@@ -318,14 +318,14 @@
     },
     {
       "name": "Alpine F1 Team",
-      "points": 87.0,
+      "points": 89.0,
       "wins": 0,
       "position": 6,
       "title_chance": 0.0
     },
     {
       "name": "Haas F1 Team",
-      "points": 31.0,
+      "points": 32.0,
       "wins": 0,
       "position": 7,
       "title_chance": 0.0
@@ -359,5 +359,5 @@
       "title_chance": 0.0
     }
   ],
-  "generated_at": "2026-12-06T10:48:37.668429+00:00"
+  "generated_at": "2026-12-07T18:41:49.801637+00:00"
 }
