@@ -97,7 +97,7 @@ Every number below is from races the model had never seen: each was predicted by
 | Gap to winner *(after quali)* | **0.67%** of race time | 0.89% · typical past gap | 46 races, Dec 2024 → Nov 2026 |
 | Win odds *(Brier, after quali)* | **0.027** | 0.046 · everyone equal | 54 races |
 
-_Models trained 2026-12-02 on data through 2026-11-29. Lower is better for every number._
+_Models trained 2026-12-08 on data through 2026-11-29. Lower is better for every number._
 
 <!-- ACCURACY:END -->
 

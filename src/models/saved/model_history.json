@@ -559,6 +559,62 @@
           ]
         }
       }
+    },
+    {
+      "trained_at": "2026-12-08T15:17:50+00:00",
+      "data_through": "2026-11-29",
+      "family": "ensemble",
+      "evaluation": "54 races from 2024-09-01 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
+      "stages": {
+        "pre_weekend": {
+          "mae": 3.5529,
+          "baseline_mae": 3.6409,
+          "vs_baseline_ci95": [
+            -0.1691,
+            -0.0118
+          ]
+        },
+        "post_practice": {
+          "mae": 3.5138,
+          "baseline_mae": 3.6409,
+          "vs_baseline_ci95": [
+            -0.205,
+            -0.0523
+          ]
+        },
+        "post_sprint_quali": {
+          "mae": 3.6045,
+          "baseline_mae": 3.8223,
+          "vs_baseline_ci95": [
+            -0.3947,
+            -0.0402
+          ]
+        },
+        "post_sprint": {
+          "mae": 3.505,
+          "baseline_mae": 4.4615,
+          "vs_baseline_ci95": [
+            -1.405,
+            -0.5402
+          ]
+        },
+        "post_quali": {
+          "mae": 3.0474,
+          "baseline_mae": 3.3109,
+          "vs_baseline_ci95": [
+            -0.3962,
+            -0.1379
+          ]
+        },
+        "race_day": {
+          "mae": 3.0712,
+          "baseline_mae": 3.4148,
+          "vs_baseline_ci95": [
+            -0.4903,
+            -0.2035
+          ]
+        }
+      }
     }
   ],
   "quali_delta": [
@@ -1121,6 +1177,62 @@
           ]
         }
       }
+    },
+    {
+      "trained_at": "2026-12-08T15:18:03+00:00",
+      "data_through": "2026-11-29",
+      "family": "xgb",
+      "evaluation": "54 races from 2024-09-01 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
+      "stages": {
+        "pre_weekend": {
+          "mae": 3.4566,
+          "baseline_mae": 3.4148,
+          "vs_baseline_ci95": [
+            -0.0054,
+            0.0894
+          ]
+        },
+        "post_practice": {
+          "mae": 3.4548,
+          "baseline_mae": 3.4148,
+          "vs_baseline_ci95": [
+            -0.009,
+            0.0886
+          ]
+        },
+        "post_sprint_quali": {
+          "mae": 3.5622,
+          "baseline_mae": 3.6154,
+          "vs_baseline_ci95": [
+            -0.1554,
+            0.0473
+          ]
+        },
+        "post_sprint": {
+          "mae": 3.5632,
+          "baseline_mae": 3.6154,
+          "vs_baseline_ci95": [
+            -0.1538,
+            0.0473
+          ]
+        },
+        "post_quali": {
+          "mae": 3.2488,
+          "baseline_mae": 3.4148,
+          "vs_baseline_ci95": [
+            -0.275,
+            -0.0654
+          ]
+        },
+        "race_day": {
+          "mae": 3.1113,
+          "baseline_mae": 3.4148,
+          "vs_baseline_ci95": [
+            -0.4125,
+            -0.199
+          ]
+        }
+      }
     }
   ],
   "qualifying": [
@@ -1486,6 +1598,46 @@
     },
     {
       "trained_at": "2026-12-02T01:12:44+00:00",
+      "data_through": "2026-11-29",
+      "family": "ensemble",
+      "evaluation": "78 races from 2023-08-27 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
+      "stages": {
+        "pre_weekend": {
+          "mae": 0.7346,
+          "baseline_mae": 0.7568,
+          "vs_baseline_ci95": [
+            -0.0323,
+            -0.0115
+          ]
+        },
+        "post_practice": {
+          "mae": 0.6899,
+          "baseline_mae": 0.7568,
+          "vs_baseline_ci95": [
+            -0.091,
+            -0.0398
+          ]
+        },
+        "post_sprint_quali": {
+          "mae": 0.6707,
+          "baseline_mae": 0.7531,
+          "vs_baseline_ci95": [
+            -0.1952,
+            0.0437
+          ]
+        },
+        "post_sprint": {
+          "mae": 0.6708,
+          "baseline_mae": 0.7531,
+          "vs_baseline_ci95": [
+            -0.1951,
+            0.0438
+          ]
+        }
+      }
+    },
+    {
+      "trained_at": "2026-12-08T15:19:21+00:00",
       "data_through": "2026-11-29",
       "family": "ensemble",
       "evaluation": "78 races from 2023-08-27 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
@@ -2032,6 +2184,62 @@
     },
     {
       "trained_at": "2026-12-02T01:13:14+00:00",
+      "data_through": "2026-11-29",
+      "family": "two_part",
+      "evaluation": "46 races from 2024-12-08 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
+      "stages": {
+        "pre_weekend": {
+          "mae": 0.7224,
+          "baseline_mae": 0.8938,
+          "vs_baseline_ci95": [
+            -0.2513,
+            -0.0938
+          ]
+        },
+        "post_practice": {
+          "mae": 0.7054,
+          "baseline_mae": 0.8938,
+          "vs_baseline_ci95": [
+            -0.2792,
+            -0.1001
+          ]
+        },
+        "post_sprint_quali": {
+          "mae": 0.5848,
+          "baseline_mae": 0.8245,
+          "vs_baseline_ci95": [
+            -0.3437,
+            -0.1424
+          ]
+        },
+        "post_sprint": {
+          "mae": 0.5623,
+          "baseline_mae": 0.8245,
+          "vs_baseline_ci95": [
+            -0.3794,
+            -0.1518
+          ]
+        },
+        "post_quali": {
+          "mae": 0.6735,
+          "baseline_mae": 0.8938,
+          "vs_baseline_ci95": [
+            -0.3215,
+            -0.1224
+          ]
+        },
+        "race_day": {
+          "mae": 0.6678,
+          "baseline_mae": 0.8938,
+          "vs_baseline_ci95": [
+            -0.3246,
+            -0.1294
+          ]
+        }
+      }
+    },
+    {
+      "trained_at": "2026-12-08T15:20:04+00:00",
       "data_through": "2026-11-29",
       "family": "two_part",
       "evaluation": "46 races from 2024-12-08 to 2026-11-29, each predicted by a model trained only on earlier races; none of them was used to pick hyperparameters",
