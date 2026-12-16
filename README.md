@@ -92,12 +92,12 @@ Every number below is from races the model had never seen: each was predicted by
 
 | Prediction | Model | Simple guess | Races it never saw |
 |---|---|---|---|
-| Finishing position *(after quali)* | **3.05** places | 3.31 · finish where you qualified | 54 races, Sep 2024 → Nov 2026 |
-| Qualifying gap *(after practice)* | **0.69%** of a lap | 0.76% · team's recent gap | 78 races, Aug 2023 → Nov 2026 |
-| Gap to winner *(after quali)* | **0.67%** of race time | 0.89% · typical past gap | 46 races, Dec 2024 → Nov 2026 |
-| Win odds *(Brier, after quali)* | **0.027** | 0.046 · everyone equal | 54 races |
+| Finishing position *(after quali)* | **3.03** places | 3.30 · finish where you qualified | 55 races, Sep 2024 → Dec 2026 |
+| Qualifying gap *(after practice)* | **0.60%** of a lap | 0.67% · team's recent gap | 78 races, Sep 2023 → Dec 2026 |
+| Gap to winner *(after quali)* | **0.67%** of race time | 0.90% · typical past gap | 46 races, Mar 2025 → Dec 2026 |
+| Win odds *(Brier, after quali)* | **0.028** | 0.046 · everyone equal | 55 races |
 
-_Models trained 2026-12-08 on data through 2026-11-29. Lower is better for every number._
+_Models trained 2026-12-16 on data through 2026-12-06. Lower is better for every number._
 
 <!-- ACCURACY:END -->
 
