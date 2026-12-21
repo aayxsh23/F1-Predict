@@ -1,6 +1,6 @@
 {
   "method": "every forecast snapshot the app published (data/predictions/timeline), scored against the race result",
-  "generated_at": "2026-12-16T00:10:57+00:00",
+  "generated_at": "2026-12-21T09:33:47+00:00",
   "races": [
     {
       "season": 2026,
@@ -49,10 +49,10 @@
         {
           "label": "Official grid",
           "stage": "race_day",
-          "generated_at": "2026-12-15T00:52:06.869572+00:00",
+          "generated_at": "2026-12-16T02:01:46.669397+00:00",
           "cars": 2435,
-          "finish_mae": 2.739,
-          "finish_mae_finishers": 1.901,
+          "finish_mae": 2.651,
+          "finish_mae_finishers": 1.802,
           "order_agreement": 0.905,
           "winner_called": false,
           "podium_called": 0,
@@ -370,8 +370,8 @@
     {
       "label": "Official grid",
       "races": 5,
-      "finish_mae": 2.363,
-      "finish_mae_finishers": 1.697,
+      "finish_mae": 2.345,
+      "finish_mae_finishers": 1.677,
       "winner_called_share": 0.6,
       "grid_baseline_mae": 3.033
     }
