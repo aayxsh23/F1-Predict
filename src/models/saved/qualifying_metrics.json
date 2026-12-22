@@ -13,111 +13,111 @@
       "baseline_mae": 0.6735,
       "n": 1581,
       "vs_baseline_ci95": [
-        -0.0365,
-        -0.0124
+        -0.0352,
+        -0.0134
       ]
     },
     "post_practice": {
-      "mae": 0.6022,
+      "mae": 0.6016,
       "baseline_mae": 0.6735,
       "n": 1581,
       "vs_baseline_ci95": [
-        -0.0977,
-        -0.0416
+        -0.0983,
+        -0.0421
       ]
     },
     "post_sprint_quali": {
-      "mae": 0.668,
+      "mae": 0.6661,
       "baseline_mae": 0.7531,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.2,
-        0.0427
+        -0.202,
+        0.04
       ]
     },
     "post_sprint": {
-      "mae": 0.6681,
+      "mae": 0.6661,
       "baseline_mae": 0.7531,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.2001,
-        0.0428
+        -0.202,
+        0.0401
       ]
     }
   },
   "all_walk_forward_stages": {
     "pre_weekend": {
-      "mae": 0.7892,
+      "mae": 0.789,
       "baseline_mae": 0.8047,
       "n": 3676,
       "vs_baseline_ci95": [
-        -0.0282,
-        -0.0022
+        -0.0285,
+        -0.0024
       ]
     },
     "post_practice": {
-      "mae": 0.7336,
+      "mae": 0.7335,
       "baseline_mae": 0.8047,
       "n": 3676,
       "vs_baseline_ci95": [
-        -0.0871,
-        -0.0533
+        -0.0872,
+        -0.0535
       ]
     },
     "post_sprint_quali": {
-      "mae": 0.8351,
+      "mae": 0.8334,
       "baseline_mae": 0.9592,
       "n": 468,
       "vs_baseline_ci95": [
-        -0.2485,
-        0.0002
+        -0.2495,
+        -0.002
       ]
     },
     "post_sprint": {
-      "mae": 0.8351,
+      "mae": 0.8334,
       "baseline_mae": 0.9592,
       "n": 468,
       "vs_baseline_ci95": [
-        -0.2484,
-        0.0002
+        -0.2495,
+        -0.0019
       ]
     }
   },
   "sprint_weekends": {
     "pre_weekend": {
-      "mae": 0.6701,
+      "mae": 0.6684,
       "baseline_mae": 0.6785,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.0344,
-        0.0191
+        -0.0334,
+        0.0148
       ]
     },
     "post_practice": {
-      "mae": 0.6741,
+      "mae": 0.6725,
       "baseline_mae": 0.6785,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.0602,
-        0.0752
+        -0.0623,
+        0.0739
       ]
     },
     "post_sprint_quali": {
-      "mae": 0.668,
+      "mae": 0.6661,
       "baseline_mae": 0.7531,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.2,
-        0.0427
+        -0.202,
+        0.04
       ]
     },
     "post_sprint": {
-      "mae": 0.6681,
+      "mae": 0.6661,
       "baseline_mae": 0.7531,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.2001,
-        0.0428
+        -0.202,
+        0.0401
       ]
     }
   },
@@ -127,42 +127,42 @@
       "baseline_mae": 0.5688,
       "n": 1558,
       "vs_baseline_ci95": [
-        -0.0363,
-        -0.0118
+        -0.0352,
+        -0.0128
       ]
     },
     "post_practice": {
-      "mae": 0.4971,
+      "mae": 0.4966,
       "baseline_mae": 0.5688,
       "n": 1558,
       "vs_baseline_ci95": [
-        -0.0982,
-        -0.0416
+        -0.0986,
+        -0.0421
       ]
     },
     "post_sprint_quali": {
-      "mae": 0.5472,
+      "mae": 0.5452,
       "baseline_mae": 0.6431,
       "n": 401,
       "vs_baseline_ci95": [
-        -0.2058,
-        0.0318
+        -0.2068,
+        0.0274
       ]
     },
     "post_sprint": {
-      "mae": 0.5472,
+      "mae": 0.5452,
       "baseline_mae": 0.6431,
       "n": 401,
       "vs_baseline_ci95": [
-        -0.2058,
-        0.0318
+        -0.2068,
+        0.0275
       ]
     }
   },
   "segments": {
     "stage": "post_practice",
     "era_start_rounds_1_4": {
-      "mae": 0.3976,
+      "mae": 0.3978,
       "baseline_mae": 0.546,
       "rows": 84,
       "races": 4
@@ -174,25 +174,25 @@
       "races": 4
     },
     "street_circuit": {
-      "mae": 0.6277,
+      "mae": 0.6275,
       "baseline_mae": 0.6536,
       "rows": 481,
       "races": 24
     },
     "sprint_weekend": {
-      "mae": 0.6758,
+      "mae": 0.6743,
       "baseline_mae": 0.6785,
       "rows": 408,
       "races": 20
     },
     "rookie_first_10_starts": {
-      "mae": 0.7235,
+      "mae": 0.7229,
       "baseline_mae": 0.7424,
       "rows": 79,
       "races": 38
     },
     "new_to_team_this_season": {
-      "mae": 0.6566,
+      "mae": 0.6561,
       "baseline_mae": 0.729,
       "rows": 388,
       "races": 78
@@ -253,42 +253,42 @@
     "team_track_type_form": 0.024,
     "is_sprint_weekend": 0.0207
   },
-  "trained_at": "2026-12-16T00:09:23+00:00",
+  "trained_at": "2026-12-22T11:13:04+00:00",
   "model_only_stages": {
     "pre_weekend": {
-      "mae": 0.6546,
+      "mae": 0.6542,
       "baseline_mae": 0.6735,
       "n": 1581,
       "vs_baseline_ci95": [
         -0.0382,
-        0.0002
+        -0.0006
       ]
     },
     "post_practice": {
-      "mae": 0.6025,
+      "mae": 0.6022,
       "baseline_mae": 0.6735,
       "n": 1581,
       "vs_baseline_ci95": [
-        -0.098,
-        -0.041
+        -0.0979,
+        -0.0412
       ]
     },
     "post_sprint_quali": {
-      "mae": 0.668,
+      "mae": 0.6661,
       "baseline_mae": 0.7531,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.2,
-        0.0427
+        -0.202,
+        0.04
       ]
     },
     "post_sprint": {
-      "mae": 0.6681,
+      "mae": 0.6661,
       "baseline_mae": 0.7531,
       "n": 408,
       "vs_baseline_ci95": [
-        -0.2001,
-        0.0428
+        -0.202,
+        0.0401
       ]
     }
   },
@@ -298,8 +298,8 @@
       "held_out": {
         "post_sprint_quali": {
           "n": 408,
-          "mae_model": 0.668,
-          "mae_blend": 0.668,
+          "mae_model": 0.6661,
+          "mae_blend": 0.6661,
           "blend_minus_model_ci95": [
             0.0,
             0.0
@@ -307,8 +307,8 @@
         },
         "post_sprint": {
           "n": 408,
-          "mae_model": 0.6681,
-          "mae_blend": 0.6681,
+          "mae_model": 0.6661,
+          "mae_blend": 0.6661,
           "blend_minus_model_ci95": [
             0.0,
             0.0
@@ -317,38 +317,38 @@
       }
     },
     "quali_team": {
-      "weight": 0.35,
+      "weight": 0.4,
       "held_out": {
         "pre_weekend": {
           "n": 1581,
-          "mae_model": 0.6546,
+          "mae_model": 0.6542,
           "mae_blend": 0.6492,
           "blend_minus_model_ci95": [
-            -0.013,
-            0.0019
+            -0.0134,
+            0.0032
           ]
         }
       }
     },
     "quali_split": {
-      "weight": 0.4,
+      "weight": 0.35,
       "held_out": {
         "pre_weekend": {
           "n": 1581,
-          "mae_model": 0.6546,
+          "mae_model": 0.6542,
           "mae_blend": 0.6492,
           "blend_minus_model_ci95": [
-            -0.013,
-            0.0019
+            -0.0134,
+            0.0032
           ]
         },
         "post_practice": {
           "n": 1581,
-          "mae_model": 0.6025,
-          "mae_blend": 0.6022,
+          "mae_model": 0.6022,
+          "mae_blend": 0.6016,
           "blend_minus_model_ci95": [
-            -0.0022,
-            0.0016
+            -0.0023,
+            0.0011
           ]
         }
       }

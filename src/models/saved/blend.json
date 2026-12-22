@@ -4,8 +4,8 @@
     "finish_grid_front": 0.7,
     "finish_sprint": 0.1,
     "quali_sprint": 0.0,
-    "quali_team": 0.35,
-    "quali_split": 0.4
+    "quali_team": 0.4,
+    "quali_split": 0.35
   },
   "held_out": {
     "finish_grid": {
@@ -54,8 +54,8 @@
     "quali_sprint": {
       "post_sprint_quali": {
         "n": 408,
-        "mae_model": 0.668,
-        "mae_blend": 0.668,
+        "mae_model": 0.6661,
+        "mae_blend": 0.6661,
         "blend_minus_model_ci95": [
           0.0,
           0.0
@@ -63,8 +63,8 @@
       },
       "post_sprint": {
         "n": 408,
-        "mae_model": 0.6681,
-        "mae_blend": 0.6681,
+        "mae_model": 0.6661,
+        "mae_blend": 0.6661,
         "blend_minus_model_ci95": [
           0.0,
           0.0
@@ -74,35 +74,35 @@
     "quali_team": {
       "pre_weekend": {
         "n": 1581,
-        "mae_model": 0.6546,
+        "mae_model": 0.6542,
         "mae_blend": 0.6492,
         "blend_minus_model_ci95": [
-          -0.013,
-          0.0019
+          -0.0134,
+          0.0032
         ]
       }
     },
     "quali_split": {
       "pre_weekend": {
         "n": 1581,
-        "mae_model": 0.6546,
+        "mae_model": 0.6542,
         "mae_blend": 0.6492,
         "blend_minus_model_ci95": [
-          -0.013,
-          0.0019
+          -0.0134,
+          0.0032
         ]
       },
       "post_practice": {
         "n": 1581,
-        "mae_model": 0.6025,
-        "mae_blend": 0.6022,
+        "mae_model": 0.6022,
+        "mae_blend": 0.6016,
         "blend_minus_model_ci95": [
-          -0.0022,
-          0.0016
+          -0.0023,
+          0.0011
         ]
       }
     }
   },
   "method": "one weight per blend, chosen by MAE on tuning-window walk-forward predictions (finishers for finishing position); held_out = races after the tuning window",
-  "fitted_at": "2026-12-16T00:10:03+00:00"
+  "fitted_at": "2026-12-22T11:14:03+00:00"
 }
