@@ -449,12 +449,12 @@
         "q3": 0.1278
       },
       "log_loss": {
-        "pole": 0.134,
-        "q3": 0.4124
+        "pole": 0.1342,
+        "q3": 0.4126
       },
       "calibration_error": {
-        "pole": 0.0205,
-        "q3": 0.0413
+        "pole": 0.0195,
+        "q3": 0.036
       },
       "pole_reliability": [
         {
@@ -465,26 +465,26 @@
         },
         {
           "stated": "5%-10%",
-          "n": 208,
+          "n": 209,
           "mean_stated": 0.076,
-          "happened": 0.043
+          "happened": 0.048
         },
         {
           "stated": "10%-20%",
-          "n": 241,
+          "n": 239,
           "mean_stated": 0.139,
-          "happened": 0.149
+          "happened": 0.142
         },
         {
           "stated": "20%-40%",
-          "n": 68,
-          "mean_stated": 0.261,
-          "happened": 0.456
+          "n": 69,
+          "mean_stated": 0.26,
+          "happened": 0.464
         },
         {
           "stated": "40%-100%",
           "n": 1,
-          "mean_stated": 0.446,
+          "mean_stated": 0.439,
           "happened": 0.0
         }
       ]
@@ -492,61 +492,15 @@
     "qualifying_post_sprint": {
       "brier": {
         "pole": 0.0373,
-        "q3": 0.1244
+        "q3": 0.1241
       },
       "log_loss": {
         "pole": 0.1256,
-        "q3": 0.3903
+        "q3": 0.3894
       },
       "calibration_error": {
         "pole": 0.0283,
-        "q3": 0.0371
-      },
-      "pole_reliability": [
-        {
-          "stated": "0%-5%",
-          "n": 286,
-          "mean_stated": 0.009,
-          "happened": 0.003
-        },
-        {
-          "stated": "5%-10%",
-          "n": 43,
-          "mean_stated": 0.072,
-          "happened": 0.0
-        },
-        {
-          "stated": "10%-20%",
-          "n": 56,
-          "mean_stated": 0.14,
-          "happened": 0.179
-        },
-        {
-          "stated": "20%-40%",
-          "n": 21,
-          "mean_stated": 0.264,
-          "happened": 0.381
-        },
-        {
-          "stated": "40%-100%",
-          "n": 2,
-          "mean_stated": 0.454,
-          "happened": 0.5
-        }
-      ]
-    },
-    "qualifying_post_sprint_quali": {
-      "brier": {
-        "pole": 0.0373,
-        "q3": 0.1244
-      },
-      "log_loss": {
-        "pole": 0.1256,
-        "q3": 0.3904
-      },
-      "calibration_error": {
-        "pole": 0.0283,
-        "q3": 0.0371
+        "q3": 0.0379
       },
       "pole_reliability": [
         {
@@ -576,47 +530,93 @@
         {
           "stated": "40%-100%",
           "n": 2,
-          "mean_stated": 0.454,
+          "mean_stated": 0.451,
+          "happened": 0.5
+        }
+      ]
+    },
+    "qualifying_post_sprint_quali": {
+      "brier": {
+        "pole": 0.0373,
+        "q3": 0.1241
+      },
+      "log_loss": {
+        "pole": 0.1256,
+        "q3": 0.3895
+      },
+      "calibration_error": {
+        "pole": 0.0283,
+        "q3": 0.0379
+      },
+      "pole_reliability": [
+        {
+          "stated": "0%-5%",
+          "n": 285,
+          "mean_stated": 0.009,
+          "happened": 0.004
+        },
+        {
+          "stated": "5%-10%",
+          "n": 44,
+          "mean_stated": 0.071,
+          "happened": 0.0
+        },
+        {
+          "stated": "10%-20%",
+          "n": 56,
+          "mean_stated": 0.14,
+          "happened": 0.179
+        },
+        {
+          "stated": "20%-40%",
+          "n": 21,
+          "mean_stated": 0.264,
+          "happened": 0.381
+        },
+        {
+          "stated": "40%-100%",
+          "n": 2,
+          "mean_stated": 0.451,
           "happened": 0.5
         }
       ]
     },
     "qualifying_pre_weekend": {
       "brier": {
-        "pole": 0.0409,
-        "q3": 0.1374
+        "pole": 0.0408,
+        "q3": 0.1371
       },
       "log_loss": {
-        "pole": 0.1452,
-        "q3": 0.4329
+        "pole": 0.1448,
+        "q3": 0.4322
       },
       "calibration_error": {
-        "pole": 0.0202,
-        "q3": 0.0197
+        "pole": 0.0213,
+        "q3": 0.0249
       },
       "pole_reliability": [
         {
           "stated": "0%-5%",
-          "n": 1028,
+          "n": 1029,
           "mean_stated": 0.013,
           "happened": 0.002
         },
         {
           "stated": "5%-10%",
-          "n": 224,
+          "n": 223,
           "mean_stated": 0.078,
-          "happened": 0.058
+          "happened": 0.054
         },
         {
           "stated": "10%-20%",
           "n": 295,
           "mean_stated": 0.134,
-          "happened": 0.183
+          "happened": 0.186
         },
         {
           "stated": "20%-40%",
           "n": 34,
-          "mean_stated": 0.219,
+          "mean_stated": 0.221,
           "happened": 0.265
         }
       ]
@@ -624,5 +624,5 @@
   },
   "dnf_grid_slope": 0.0475,
   "method": "temperatures per weekend stage chosen on tuning-window walk-forward predictions for the Brier score of what they produce (tau_top: win + podium; tau_field: top 10; qualifying: pole + Q3), tau_band for 80% range coverage; retirements: the field rate over the last DNF_WINDOW races; checks on held-out races",
-  "fitted_at": "2026-12-22T11:15:16+00:00"
+  "fitted_at": "2026-12-29T12:11:00+00:00"
 }
